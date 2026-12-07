@@ -1,0 +1,17 @@
+{
+  "id": "sakina-azkar-translations",
+  "version": "1.0.0",
+  "format": 1,
+  "files": {
+    "ru": {
+      "path": "data/sakina-azkar.ru.json",
+      "size": 591434,
+      "sha256": "437d5e694e4dd6782c318af75ebc8f7989bad37da58ccb5079a1f62857a968d6"
+    },
+    "en": {
+      "path": "data/sakina-azkar.en.json",
+      "size": 449846,
+      "sha256": "23e8b1799a572d177bfe17bf25ad42a2a46f1af28a895ab38b70a71efd806add"
+    }
+  }
+}
