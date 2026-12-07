@@ -1,13 +1,15 @@
-# Sakina Azkar — Russian & English translations
+# Duas & Azkar with Translation and Transliteration (Arabic · English · Russian)
 
-**Azkar, duas and the Beautiful Names of Allah from the SAKINA apps, translated into Russian and English — with the original Arabic text.**
+**Dua and dhikr with translation and transliteration: morning and evening azkar, duas from the Qur’an and the Sunnah, ruqyah, the Beautiful Names of Allah (Asma ul Husna) and the khatm dua — the original Arabic text, transliteration and a careful English or Russian translation, as free open JSON.**
 
-[Русская версия ниже](#русский) · Mirror: [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/sakina-azkar-translations)
+*Дуа и азкары с переводом и транскрипцией: арабский текст, транслитерация и перевод на русский и английский.*
+
+[Русская версия ниже](#русский) · Mirror: [Hugging Face](https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration)
 
 | File | Language | Contents |
 |---|---|---|
-| [`data/sakina-azkar.ru.json`](data/sakina-azkar.ru.json) | Russian | Arabic · transliteration · Russian translation |
-| [`data/sakina-azkar.en.json`](data/sakina-azkar.en.json) | English | Arabic · transliteration · English translation |
+| [`data/dua-azkar-russian-translation-transliteration.json`](data/dua-azkar-russian-translation-transliteration.json) | Russian | Arabic · transliteration · Russian translation |
+| [`data/dua-azkar-english-translation-transliteration.json`](data/dua-azkar-english-translation-transliteration.json) | English | Arabic · transliteration · English translation |
 | [`manifest.json`](manifest.json) | — | version, size and SHA-256 of every file |
 
 Each file is complete on its own and contains:
@@ -27,8 +29,8 @@ The translations were made by **SAKINA DevGroup** from SAKINA’s Tajik collecti
 
 ```jsonc
 {
-  "id": "sakina-azkar-en",
-  "name": "Sakina: Azkar, Duas and the Names of Allah — English translation",
+  "id": "sakina-dua-azkar-en",
+  "name": "Duas and Azkar with Translation and Transliteration — Arabic, English, transliteration (SAKINA)",
   "language": "en",
   "version": "1.0.0",
   "translator": "SAKINA DevGroup",
@@ -59,12 +61,12 @@ The translations were made by **SAKINA DevGroup** from SAKINA’s Tajik collecti
 
 | | GitHub | Hugging Face |
 |---|---|---|
-| Russian | `https://raw.githubusercontent.com/SakinaDevGroup/sakina-azkar-translations/main/data/sakina-azkar.ru.json` | `https://huggingface.co/datasets/SakinaDevGroup/sakina-azkar-translations/resolve/main/data/sakina-azkar.ru.json` |
-| English | `https://raw.githubusercontent.com/SakinaDevGroup/sakina-azkar-translations/main/data/sakina-azkar.en.json` | `https://huggingface.co/datasets/SakinaDevGroup/sakina-azkar-translations/resolve/main/data/sakina-azkar.en.json` |
+| Russian | `https://raw.githubusercontent.com/SakinaDevGroup/dua-azkar-translation-transliteration/main/data/dua-azkar-russian-translation-transliteration.json` | `https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration/resolve/main/data/dua-azkar-russian-translation-transliteration.json` |
+| English | `https://raw.githubusercontent.com/SakinaDevGroup/dua-azkar-translation-transliteration/main/data/dua-azkar-english-translation-transliteration.json` | `https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration/resolve/main/data/dua-azkar-english-translation-transliteration.json` |
 
 ```python
 import json, urllib.request
-url = "https://raw.githubusercontent.com/SakinaDevGroup/sakina-azkar-translations/main/data/sakina-azkar.en.json"
+url = "https://raw.githubusercontent.com/SakinaDevGroup/dua-azkar-translation-transliteration/main/data/dua-azkar-english-translation-transliteration.json"
 data = json.load(urllib.request.urlopen(url))
 print(data["names"][0]["arabic"], "—", data["names"][0]["name"])
 ```
@@ -73,22 +75,22 @@ Check a download against `sha256` in [`manifest.json`](manifest.json). [Sakina Q
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use, share and adapt, including commercially, with attribution — **“Sakina Azkar translations, SAKINA DevGroup”** and a link to this repository. The Arabic text of the Qur’an, the hadith and the duas is not subject to copyright.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use, share and adapt, including commercially, with attribution — **“Duas & Azkar with Translation and Transliteration, SAKINA DevGroup”** and a link to this repository. The Arabic text of the Qur’an, the hadith and the duas is not subject to copyright.
 
-If you find a mistake, please [open an issue](https://github.com/SakinaDevGroup/sakina-azkar-translations/issues).
+If you find a mistake, please [open an issue](https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration/issues).
 
 ---
 
 <a id="русский"></a>
 
-# Сакина: азкары — переводы на русский и английский
+# Дуа и азкары с переводом и транскрипцией (арабский · русский · английский)
 
-**Азкары, дуа и прекрасные имена Аллаха из приложений SAKINA в переводе на русский и английский — с арабским оригиналом.**
+**Дуа и зикры с переводом и транскрипцией: утренние и вечерние азкары, дуа из Корана и Сунны, рукья, прекрасные имена Аллаха (аль-Асма уль-Хусна) и дуа по завершении Корана — арабский текст, транслитерация (транскрипция) и перевод на русский и английский язык, в открытом формате JSON.**
 
 | Файл | Язык | Содержание |
 |---|---|---|
-| [`data/sakina-azkar.ru.json`](data/sakina-azkar.ru.json) | русский | арабский текст · транслитерация · русский перевод |
-| [`data/sakina-azkar.en.json`](data/sakina-azkar.en.json) | английский | арабский текст · транслитерация · английский перевод |
+| [`data/dua-azkar-russian-translation-transliteration.json`](data/dua-azkar-russian-translation-transliteration.json) | русский | арабский текст · транслитерация · русский перевод |
+| [`data/dua-azkar-english-translation-transliteration.json`](data/dua-azkar-english-translation-transliteration.json) | английский | арабский текст · транслитерация · английский перевод |
 | [`manifest.json`](manifest.json) | — | версия, размер и SHA-256 каждого файла |
 
 В каждом файле: 134 раздела азкаров (293 зикра), 48 дуа из Корана (с указанием суры и аята), 55 дуа из Сунны, 12 текстов рукьи, имена Аллаха с толкованием (82 статьи; близкие по смыслу имена объединены) и два варианта дуа по завершении Корана (57 частей).
@@ -97,6 +99,6 @@ If you find a mistake, please [open an issue](https://github.com/SakinaDevGroup/
 
 Структура файлов описана выше (раздел **Format**); порядок и `id` в обоих языках совпадают.
 
-**Лицензия:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) — можно свободно использовать, распространять и изменять, в том числе в коммерческих целях, с указанием авторства: «Переводы азкаров Sakina, SAKINA DevGroup» и ссылкой на этот репозиторий.
+**Лицензия:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru) — можно свободно использовать, распространять и изменять, в том числе в коммерческих целях, с указанием авторства: «Дуа и азкары с переводом и транскрипцией, SAKINA DevGroup» и ссылкой на этот репозиторий.
 
-Нашли ошибку? [Сообщите нам](https://github.com/SakinaDevGroup/sakina-azkar-translations/issues).
+Нашли ошибку? [Сообщите нам](https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration/issues).

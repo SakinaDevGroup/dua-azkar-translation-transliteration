@@ -1,14 +1,14 @@
 {
-  "id": "sakina-azkar-en",
-  "name": "Sakina: Azkar, Duas and the Names of Allah — English translation",
+  "id": "sakina-dua-azkar-en",
+  "name": "Duas and Azkar with Translation and Transliteration — Arabic, English, transliteration (SAKINA)",
   "description": "Morning and evening azkar, duas from the Qur’an and the Sunnah, ruqyah, the Beautiful Names of Allah with their meanings, and the dua for completing the Qur’an: Arabic text, transliteration and English translation.",
   "language": "en",
   "version": "1.0.0",
   "translator": "SAKINA DevGroup",
   "translated_from": "tg",
   "license": "CC BY 4.0",
-  "homepage": "https://github.com/SakinaDevGroup/sakina-azkar-translations",
-  "mirror": "https://huggingface.co/datasets/SakinaDevGroup/sakina-azkar-translations",
+  "homepage": "https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "mirror": "https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration",
   "counts": {
     "azkar_categories": 134,
     "azkar": 293,

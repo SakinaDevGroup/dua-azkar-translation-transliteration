@@ -1,17 +1,17 @@
 {
-  "id": "sakina-azkar-translations",
+  "id": "dua-azkar-translation-transliteration",
   "version": "1.0.0",
   "format": 1,
   "files": {
     "ru": {
-      "path": "data/sakina-azkar.ru.json",
-      "size": 591434,
-      "sha256": "437d5e694e4dd6782c318af75ebc8f7989bad37da58ccb5079a1f62857a968d6"
+      "path": "data/dua-azkar-russian-translation-transliteration.json",
+      "size": 591543,
+      "sha256": "219fa525e341a992891d93eb612e8ee38dca443a0e3c73ec846042c9f8e3a4c5"
     },
     "en": {
-      "path": "data/sakina-azkar.en.json",
-      "size": 449846,
-      "sha256": "23e8b1799a572d177bfe17bf25ad42a2a46f1af28a895ab38b70a71efd806add"
+      "path": "data/dua-azkar-english-translation-transliteration.json",
+      "size": 449905,
+      "sha256": "5765d42237ff75043e3e08b711ac44b8170ee9e4f8eaaf4c651759f43315afee"
     }
   }
 }
