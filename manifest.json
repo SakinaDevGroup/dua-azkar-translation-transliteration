@@ -1,6 +1,6 @@
 {
   "id": "dua-azkar-translation-transliteration",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "format": 1,
   "files": {
     "ru": {
@@ -65,6 +65,38 @@
         "path": "data/english/khatm-quran-dua-english-translation-transliteration.json",
         "size": 78690,
         "sha256": "0a1af9ee91eed28e58f21afd39f8f00985170873fe3fef5b1529d9e2b2639d0c"
+      }
+    },
+    "tg": {
+      "azkar": {
+        "path": "data/tajik/azkar-tajik-translation-transliteration.json",
+        "size": 321442,
+        "sha256": "320abead7938f193661d8b9c345c28bc53289c8892b470032ea6f42ed65333e5"
+      },
+      "duas_quran": {
+        "path": "data/tajik/dua-from-quran-tajik-translation-transliteration.json",
+        "size": 38271,
+        "sha256": "9662d090970b9e073981fae57988c2b47621df40a1b788240fbc9258fa8f0fd8"
+      },
+      "duas_sunnah": {
+        "path": "data/tajik/dua-from-sunnah-tajik-translation-transliteration.json",
+        "size": 71906,
+        "sha256": "40befcff26efd8b96ddee0f59cd22e04ffdf8de58f59cf7dd74818b49ec58ed7"
+      },
+      "ruqyah": {
+        "path": "data/tajik/ruqyah-tajik-translation-transliteration.json",
+        "size": 18857,
+        "sha256": "fa7f3b980f761e21f02fe383b79fad04d260f13149b389acb03e410a9a66dec6"
+      },
+      "names": {
+        "path": "data/tajik/names-of-allah-asma-ul-husna-tajik-translation.json",
+        "size": 50163,
+        "sha256": "6c0494d19491cff3b1ddd2a8077a5c0b449723b9bae987f1cc36c943cf2b0efa"
+      },
+      "khatm": {
+        "path": "data/tajik/khatm-quran-dua-tajik-translation-transliteration.json",
+        "size": 103797,
+        "sha256": "105caf819d798ee9407d8b0fe28d172253065adcc87118bad8025065338e4516"
       }
     }
   }
