@@ -4,14 +4,68 @@
   "format": 1,
   "files": {
     "ru": {
-      "path": "data/dua-azkar-russian-translation-transliteration.json",
-      "size": 591543,
-      "sha256": "219fa525e341a992891d93eb612e8ee38dca443a0e3c73ec846042c9f8e3a4c5"
+      "azkar": {
+        "path": "data/russian/azkar-russian-translation-transliteration.json",
+        "size": 314209,
+        "sha256": "772a4a9ca0a32c17c7946a931e8e17662137b054e7fb1bf08dc8ca4b1fd53d0b"
+      },
+      "duas_quran": {
+        "path": "data/russian/dua-from-quran-russian-translation-transliteration.json",
+        "size": 37996,
+        "sha256": "c64b2b604aeb5865e0c3502211088911cb5306ff66e49d78c7ff9cf05ab4d12b"
+      },
+      "duas_sunnah": {
+        "path": "data/russian/dua-from-sunnah-russian-translation-transliteration.json",
+        "size": 70171,
+        "sha256": "bb3cb84715fd99a59fedf7b8823ed89afe82db50dcd1ca4647453d56d1e54206"
+      },
+      "ruqyah": {
+        "path": "data/russian/ruqyah-russian-translation-transliteration.json",
+        "size": 18323,
+        "sha256": "4b82e6fea9187bc6ffa5e71c095a7d90b6493cc9adb06e7561d17f2435192e8c"
+      },
+      "names": {
+        "path": "data/russian/names-of-allah-asma-ul-husna-russian-translation.json",
+        "size": 49775,
+        "sha256": "0a03e7f6a7596d0e87567a1038ed4db7aec2a7c780ac964f5d47f9caaf581d3e"
+      },
+      "khatm": {
+        "path": "data/russian/khatm-quran-dua-russian-translation-transliteration.json",
+        "size": 102554,
+        "sha256": "d5e093e2c79eb9ec39e369654dde6f1dfd79db63da41ebf97759e9dd43124d72"
+      }
     },
     "en": {
-      "path": "data/dua-azkar-english-translation-transliteration.json",
-      "size": 449905,
-      "sha256": "5765d42237ff75043e3e08b711ac44b8170ee9e4f8eaaf4c651759f43315afee"
+      "azkar": {
+        "path": "data/english/azkar-english-translation-transliteration.json",
+        "size": 240181,
+        "sha256": "b2f51d8ab0142c23840fbdd7b685ef2e89522829e2bc75fa15bc90a8c8c91831"
+      },
+      "duas_quran": {
+        "path": "data/english/dua-from-quran-english-translation-transliteration.json",
+        "size": 29627,
+        "sha256": "c2362025da1e60747ce90c653a049c1bb97b52bb8aa9e148b599cb5f539cd08b"
+      },
+      "duas_sunnah": {
+        "path": "data/english/dua-from-sunnah-english-translation-transliteration.json",
+        "size": 53428,
+        "sha256": "7a4b0d5a747bc5efb200ca223382b62e13f9782577f04e6888e1ef3f6190e654"
+      },
+      "ruqyah": {
+        "path": "data/english/ruqyah-english-translation-transliteration.json",
+        "size": 14566,
+        "sha256": "114aa6b492330d399bc19372e3bf5c3acf84c2e7451afd0190fc7030fd091e2f"
+      },
+      "names": {
+        "path": "data/english/names-of-allah-asma-ul-husna-english-translation.json",
+        "size": 34327,
+        "sha256": "ae492456da6828bcbf8943fb7c46e9943aac3e1b355cac2c9b8e2d0084b26aa1"
+      },
+      "khatm": {
+        "path": "data/english/khatm-quran-dua-english-translation-transliteration.json",
+        "size": 78690,
+        "sha256": "0a1af9ee91eed28e58f21afd39f8f00985170873fe3fef5b1529d9e2b2639d0c"
+      }
     }
   }
 }

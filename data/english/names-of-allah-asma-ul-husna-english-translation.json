@@ -1,0 +1,508 @@
+{
+  "id": "sakina-names-of-allah-asma-ul-husna-en",
+  "name": "Names of Allah (Asma ul Husna) with Meanings — English",
+  "description": "The Beautiful Names of Allah: Arabic spelling, English pronunciation and the meaning of each name.",
+  "section": "names",
+  "language": "en",
+  "version": "1.0.0",
+  "translator": "SAKINA DevGroup",
+  "translated_from": "tg",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "mirror": "https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "count": 82,
+  "items": [
+    {
+      "id": 1,
+      "arabic": "اَللهُ جَلَّ جَلَالُه",
+      "name": "Allah, Exalted is His Majesty",
+      "meaning": "Meaning: The name “Allah” shows that He alone is the One who is worshipped. All creation worships Him with love and deep reverence, with obedience, and in times of need and hardship. This name gathers within it the meanings of all of Allah’s beautiful names."
+    },
+    {
+      "id": 2,
+      "arabic": "ٱلرَّبُّ",
+      "name": "Ar-Rabb",
+      "meaning": "Meaning: The One who created all things, owns them and governs them. He nurtures all creation with His blessings, and He raises His beloved servants with what purifies their hearts. It is not permissible to call anyone other than Allah the Most High “rabb”, except in a compound phrase such as “rabb al-usrah” (the head of a family). It occurs 900 times in the Qur’an."
+    },
+    {
+      "id": 3,
+      "arabic": "ٱلْوَاحِدُ ٱلْأَحَد",
+      "name": "Al-Wahid, Al-Ahad",
+      "meaning": "Meaning: The One, ever unique, with none beside Him. He is one in His essence, His attributes, His actions, His lordship and His divinity, and in His oneness He alone deserves worship. In the Qur’an, the name Al-Wahid occurs 22 times and the name Al-Ahad once."
+    },
+    {
+      "id": 4,
+      "arabic": "ٱلرَّحْمَٰنُ ٱلرَّحِيم",
+      "name": "Ar-Rahman, Ar-Rahim",
+      "meaning": "Meaning: Both names, Ar-Rahman and Ar-Rahim, point to Allah’s all-embracing mercy. Ar-Rahman is the general mercy that covers all creation, including bringing it into being and providing for it. Ar-Rahim is the special mercy reserved for the believers in this world and the Hereafter. In the Qur’an, the name Ar-Rahman occurs 57 times and the name Ar-Rahim 123 times."
+    },
+    {
+      "id": 5,
+      "arabic": "ٱلْحَيُّ",
+      "name": "Al-Hayy",
+      "meaning": "Meaning: The One who never dies. His life is perfect life, comprising every attribute of perfection and free of every kind of deficiency. The perfection of His life means that neither sleep nor even drowsiness overtakes Him. The name Al-Hayy occurs 5 times in the Qur’an."
+    },
+    {
+      "id": 6,
+      "arabic": "ٱلْقَيُّومُ",
+      "name": "Al-Qayyum",
+      "meaning": "Meaning: The One who subsists by Himself and needs no one, while everything in existence depends on Him and is in need of Him. He is the One by whom all things are sustained. The name Al-Qayyum occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 7,
+      "arabic": "ٱلْأوَّلُ ٱلْآخِرُ",
+      "name": "Al-Awwal, Al-Akhir",
+      "meaning": "Meaning: The First, before whom there was nothing, and after whom all things came into being. The Last, who remains forever: His existence has no end, and there is nothing after Him. Each of these names occurs once in the Qur’an."
+    },
+    {
+      "id": 8,
+      "arabic": "ٱلظَّٰهِرُ ٱلْبَاطِنُ",
+      "name": "Az-Zahir, Al-Batin",
+      "meaning": "Meaning: The Manifest, who is above all things and higher than everything; nothing is above Him. The Hidden, who is near to all things, knowing every secret and everything concealed; nothing is hidden from Him. Each of these names occurs once in the Qur’an."
+    },
+    {
+      "id": 9,
+      "arabic": "ٱلْوَارِثُ",
+      "name": "Al-Warith",
+      "meaning": "Meaning: The One who remains after all creation has passed away. When people die, all their wealth and possessions return to Him. Allah is everlasting and the true Owner of all things; He grants inheritance to whom He wills and makes successors of those He loves. The name Al-Warith occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 10,
+      "arabic": "ٱلْقُدُّوسُ",
+      "name": "Al-Quddus",
+      "meaning": "Meaning: The Most Pure, free of every fault, evil and imperfection, for He is described with attributes of majesty and perfection. The name Al-Quddus occurs twice in the Qur’an."
+    },
+    {
+      "id": 11,
+      "arabic": "السُّبُّوحُ",
+      "name": "As-Subbuh",
+      "meaning": "Meaning: The One free of all imperfection, of any partner, and of anything unbefitting His divinity. All creation glorifies and exalts Him and declares Him free of every evil, because of the perfection and beauty of His names and attributes. This name does not appear in the Qur’an, but it is narrated in the hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 12,
+      "arabic": "ٱلسَّلَامُ",
+      "name": "As-Salam",
+      "meaning": "Meaning: The One free of all faults and imperfections, by virtue of His perfection and the perfection of His attributes and actions. He is the One who, in His oneness, grants His creation safety and keeps it secure. The name As-Salam occurs once in the Qur’an."
+    },
+    {
+      "id": 13,
+      "arabic": "ٱلْمُؤْمِنُ",
+      "name": "Al-Mu’min",
+      "meaning": "Meaning: The One who affirms His own truth through the proofs of His oneness, and affirms the truthfulness of His messengers and of those who follow them. He keeps His servants safe from any injustice on His part, grants His believing servants security through the rulings He decrees for them, fills their hearts with peace and closeness to Him, and removes their fear whenever they turn to Him, in this world and on the Day of the Great Terror. The name Al-Mu’min occurs once in the Qur’an."
+    },
+    {
+      "id": 14,
+      "arabic": "ٱلْحَقُّ",
+      "name": "Al-Haqq",
+      "meaning": "Meaning: The One whose existence is certain; the One rightfully worshipped; the Lord and King about whom there is no doubt, perfect in His actions and attributes. Therefore His word is true, His judgement and decree are true, and His promise and His law are true. The name Al-Haqq occurs 10 times in the Qur’an."
+    },
+    {
+      "id": 15,
+      "arabic": "ٱلْمُتَكَبِّرُ",
+      "name": "Al-Mutakabbir",
+      "meaning": "Meaning: The Supremely Great and Majestic, exalted above the qualities of His creation, prevailing over the oppressors among them. No one but He, glorified and exalted be He, is praised with this name. The name Al-Mutakabbir occurs 10 times in the Qur’an."
+    },
+    {
+      "id": 16,
+      "arabic": "ٱلْعَظِيمُ",
+      "name": "Al-‘Azim",
+      "meaning": "Meaning: The One who unites in Himself every attribute of greatness, majesty and grandeur. He is magnificent in His essence, His names and His attributes. No created being deserves to be revered in the way He, glorified be He, is revered: with the heart, the tongue and the limbs. The name Al-‘Azim occurs 9 times in the Qur’an."
+    },
+    {
+      "id": 17,
+      "arabic": "ٱلْكَبِيرُ",
+      "name": "Al-Kabir",
+      "meaning": "Meaning: The One described with majesty and greatness, great in His essence, His attributes and His actions; there is nothing greater than He. The name Al-Kabir occurs 6 times in the Qur’an."
+    },
+    {
+      "id": 18,
+      "arabic": "ٱلْعَلِيُّ الْأَعْلَى ٱلْمُتَعَالِي",
+      "name": "Al-‘Aliyy, Al-A‘la, Al-Muta‘al",
+      "meaning": "Meaning: The One to whom absolute, perfect highness belongs in every respect: in essence, in standing, in attributes, in power and in dominion. He is high above His creation, and everything is under His might and authority. In the Qur’an, the name Al-‘Aliyy occurs 8 times, Al-A‘la twice and Al-Muta‘al once."
+    },
+    {
+      "id": 19,
+      "arabic": "ٱللَّطِيفُ",
+      "name": "Al-Latif",
+      "meaning": "Meaning: The One whose knowledge encompasses the subtlest of matters, and who conveys His mercy and goodness to His servants in hidden, gentle ways. The name Al-Latif occurs 7 times in the Qur’an."
+    },
+    {
+      "id": 20,
+      "arabic": "ٱلْحَكَمُ",
+      "name": "Al-Hakim",
+      "meaning": "Meaning: The One who possesses supreme wisdom in His decree, His law and His recompense on the Day of Resurrection. He created everything in the best way; He created nothing in vain, and He legislated and decreed nothing without wisdom in it. The name Al-Hakim occurs 91 times in the Qur’an."
+    },
+    {
+      "id": 21,
+      "arabic": "ٱلْوَاسِعُ",
+      "name": "Al-Wasi‘",
+      "meaning": "Meaning: The One who encompasses all things in mercy and knowledge, and whose provision reaches all His creation; no one can fully enumerate His praise. The name Al-Wasi‘ occurs 9 times in the Qur’an."
+    },
+    {
+      "id": 22,
+      "arabic": "ٱلْعَلِيمُ ٱلْعَالِمُ عَلَّامُ الْغُيُوبِ",
+      "name": "Al-‘Alim, Al-‘Aalim, ‘Allam al-Ghuyub",
+      "meaning": "Meaning: The One whose knowledge encompasses the apparent and the hidden, the secret and the open; nothing is concealed from Him, and He knows what was and what is. In the Qur’an, the name Al-‘Alim (the All-Knowing) occurs 157 times, Al-‘Aalim (the Knower) 13 times, and ‘Allam al-Ghuyub (Knower of the Unseen) 4 times."
+    },
+    {
+      "id": 23,
+      "arabic": "ٱلْمَلِكُ ٱلْمَلِيكُ ٱلْمَالِكُ",
+      "name": "Al-Malik, Al-Maliik, Al-Maalik",
+      "meaning": "Meaning: The One to whom belongs the dominion of the heavens and the earth and all who are in them. There is no king above Him, and everything is beneath Him; perfect sovereignty and the disposal of the whole universe are His, and He is the Owner of all things. The name Al-Maliik indicates the vastness of His dominion. In the Qur’an, the name Al-Malik (the King) occurs 5 times, Al-Maliik once, and Al-Maalik (the Owner) twice."
+    },
+    {
+      "id": 24,
+      "arabic": "ٱلْحَمِيدُ",
+      "name": "Al-Hamid",
+      "meaning": "Meaning: The Praiseworthy in all His actions, words, attributes, names, law and decree. He is praised in every circumstance, and He deserves all praise for His perfect attributes and His abundant kindness to creation. The name Al-Hamid occurs 17 times in the Qur’an."
+    },
+    {
+      "id": 25,
+      "arabic": "ٱلْمَاجِدُ",
+      "name": "Al-Majid",
+      "meaning": "Meaning: The One possessing perfect and vast attributes; great is He and great are His deeds; He is most generous, and His creation extols and glorifies Him for His majesty. The name Al-Majid occurs twice in the Qur’an."
+    },
+    {
+      "id": 26,
+      "arabic": "ٱلْخَبِيرُ",
+      "name": "Al-Khabir",
+      "meaning": "Meaning: The One whose knowledge encompasses the hidden and the concealed just as it encompasses what is apparent. The name Al-Khabir occurs 45 times in the Qur’an."
+    },
+    {
+      "id": 27,
+      "arabic": "ٱلْقَوِيُّ",
+      "name": "Al-Qawiyy",
+      "meaning": "Meaning: The One with perfect strength and might: no one can overcome Him, and no one can hold back His judgement. His command is carried out and His decree is fulfilled among His creation. He is the Helper of His believing servants, and His punishment is severe for those who disbelieve in His signs and deny His oneness. The name Al-Qawiyy occurs 9 times in the Qur’an."
+    },
+    {
+      "id": 28,
+      "arabic": "ٱلْمَتِينُ",
+      "name": "Al-Matin",
+      "meaning": "Meaning: The One who is utterly strong and firm: His power never diminishes, and neither weariness nor difficulty touches Him in His affairs. The name Al-Matin occurs once in the Qur’an."
+    },
+    {
+      "id": 29,
+      "arabic": "ٱلْعَزِيزُ",
+      "name": "Al-‘Aziz",
+      "meaning": "Meaning: The Mighty, the Prevailing, the Great and Awe-inspiring. His rank is supreme; He has prevailed over all creation, and all of it submits to His might in humility and surrender. The name Al-‘Aziz occurs 92 times in the Qur’an."
+    },
+    {
+      "id": 30,
+      "arabic": "الْقَاهِرُ ٱلْقَهَّارُ",
+      "name": "Al-Qahir, Al-Qahhar",
+      "meaning": "Meaning: The One before whom necks bow, the arrogant are humbled and faces are lowered; the One who has prevailed over all things, to whom all creation has submitted, humble before His majesty, greatness and grandeur. In the Qur’an, the name Al-Qahir occurs twice and Al-Qahhar 6 times."
+    },
+    {
+      "id": 31,
+      "arabic": "ٱلْقَادِرُ ٱلْقَدِيرُ ٱلْمُقْتَدِر",
+      "name": "Al-Qaadir, Al-Qadir, Al-Muqtadir",
+      "meaning": "Meaning: The One able to do whatever He wills; nothing on earth or in the heavens can render Him powerless. Al-Muqtadir emphasises His power even more, and Al-Qadir means the One of perfect power. In the Qur’an, the name Al-Qaadir (the Able) occurs 12 times, Al-Qadir (the All-Powerful) 45 times, and Al-Muqtadir 4 times."
+    },
+    {
+      "id": 32,
+      "arabic": "ٱلْجَبَّارُ",
+      "name": "Al-Jabbar",
+      "meaning": "Meaning: The High, the Supreme, the All-Compelling, whose will prevails over His creation. He is also the Most Kind, who mends broken hearts and supports the weak and helpless and whoever seeks refuge in Him. The name Al-Jabbar occurs once in the Qur’an."
+    },
+    {
+      "id": 33,
+      "arabic": "ٱلْخَٰلِقُ الْخَلَّاق",
+      "name": "Al-Khaliq, Al-Khallaq",
+      "meaning": "Meaning: Al-Khaliq is the One who brought creation into being, originating it without any previous model. Al-Khallaq points to the vastness of Allah’s creation, His constant creating and His perfection in it. In the Qur’an, the name Al-Khaliq occurs 8 times and Al-Khallaq twice."
+    },
+    {
+      "id": 34,
+      "arabic": "الْبَارِئ",
+      "name": "Al-Bari’",
+      "meaning": "Meaning: The One who brought beings into existence from nothing. Al-Bari’ means that He brings into the world, in a definite and specific form, what He had previously decreed and willed, and makes it real. The name Al-Bari’ occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 35,
+      "arabic": "ٱلْمُصَوِّرُ",
+      "name": "Al-Musawwir",
+      "meaning": "Meaning: The One who brings into being whatever He wills in whatever form He wills; He fashioned His creation in the shape He Himself desired, in accordance with His wisdom and perfect knowledge. The name Al-Musawwir occurs once in the Qur’an."
+    },
+    {
+      "id": 36,
+      "arabic": "ٱلْمُهَيْمِنُ",
+      "name": "Al-Muhaymin",
+      "meaning": "Meaning: The One who watches over His creation and governs their affairs, their provision and their life spans. He is aware of their every state, has power over them, protects them and encompasses them from every side. The name Al-Muhaymin occurs once in the Qur’an."
+    },
+    {
+      "id": 37,
+      "arabic": "ٱلْحَافِظُ ٱلْحَفِيظُ",
+      "name": "Al-Haafiz, Al-Hafiz",
+      "meaning": "Meaning: The One who preserves the heavens and the earth and all that is in them and between them. He records the deeds of His creation and protects His believing servants from ruin, from the devils and from falling into sin. In the Qur’an, the name Al-Haafiz (the Guardian) occurs 3 times and Al-Hafiz (the Preserver) 3 times."
+    },
+    {
+      "id": 38,
+      "arabic": "ٱلْوَلِيُّ ٱلْمَوْلَىٰ",
+      "name": "Al-Waliyy, Al-Mawla",
+      "meaning": "Meaning: Al-Waliyy is the Helper and Protector who takes charge of His servants’ affairs and brings them to completion. Al-Mawla is the Lord of all creation: their Lord, their Owner, their Creator, their Provider and their true God. For the believers, He is a special Protector, supporting them with particular love, guidance and help. In the Qur’an, the name Al-Waliyy occurs 15 times and Al-Mawla 12 times."
+    },
+    {
+      "id": 39,
+      "arabic": "ٱلنَّصِيرُ خَيْرُ ٱلنَّاصِرِين",
+      "name": "An-Nasir, Khayr an-Nasirin",
+      "meaning": "Meaning: The One who grants victory to whomever He wills of His believing servants. Whoever He helps, no one can overcome; and whoever He forsakes will have no helper. In the Qur’an, the name An-Nasir occurs 4 times and Khayr an-Nasirin (the Best of Helpers) once."
+    },
+    {
+      "id": 40,
+      "arabic": "ٱلْوَكِيلُ الْكَفِيل",
+      "name": "Al-Wakil, Al-Kafil",
+      "meaning": "Meaning: Al-Wakil is the One who has taken charge of managing all creation and has undertaken to provide for their sustenance and needs. He is sufficient for everyone who puts their trust in Him: He guides His friends with ease, rescues them from hardship and suffices them in all their affairs. Al-Kafil also means Witness, Guardian and Guarantor. In the Qur’an, the name Al-Wakil occurs 14 times and Al-Kafil once."
+    },
+    {
+      "id": 41,
+      "arabic": "ٱلْكَافِي",
+      "name": "Al-Kafi",
+      "meaning": "Meaning: The One who is sufficient for all His servants in providing for them, managing their affairs and setting their condition right. He is also sufficient for His believing friends: He protects them and supports them with help and backing. The name Al-Kafi occurs once in the Qur’an."
+    },
+    {
+      "id": 42,
+      "arabic": "ٱلصَّمَدُ",
+      "name": "As-Samad",
+      "meaning": "Meaning: The perfect Master, full of majesty, to whom all creation turns with its needs and in whom it seeks refuge in times of difficulty. Hearts too turn to Him in hope and in fear. The name As-Samad occurs once in the Qur’an."
+    },
+    {
+      "id": 43,
+      "arabic": "الرَّزَّاق الرَّازِّق",
+      "name": "Ar-Razzaq, Ar-Raziq",
+      "meaning": "Meaning: The One who has undertaken the general provision of all creation, and who grants His believing servants a special provision: faith, beneficial knowledge and lawful sustenance. The name Ar-Razzaq shows that He provides abundantly. In the Qur’an, the name Ar-Razzaq occurs once and Ar-Raziq 5 times."
+    },
+    {
+      "id": 44,
+      "arabic": "ٱلْفَتَّاحُ",
+      "name": "Al-Fattah",
+      "meaning": "Meaning: The One who judges between His servants; He opens for them the gates of provision and mercy, resolves their difficulties and eases the paths that were closed to them. The name Al-Fattah occurs once in the Qur’an."
+    },
+    {
+      "id": 45,
+      "arabic": "الْمُبَيِّنُ",
+      "name": "Al-Mubin",
+      "meaning": "Meaning: The One whose existence and oneness are clear and evident, for the proofs of them are manifest. And He is the One who makes the truth clear and plain to people. The name Al-Mubin occurs once in the Qur’an."
+    },
+    {
+      "id": 46,
+      "arabic": "ٱلْهَادِي",
+      "name": "Al-Hadi",
+      "meaning": "Meaning: The One who inspired His creation to know Him and His lordship, and guided them to what benefits them and to earning their provision. He showed people the way of good and the way of evil, and He guides whomever He wills of them to His straight path, granting success and inspiration. The name Al-Hadi occurs twice in the Qur’an."
+    },
+    {
+      "id": 47,
+      "arabic": "الْحَكَمُ خَيْرُ الْحَاكِمِينَ",
+      "name": "Al-Hakam, Khayr al-Hakimin",
+      "meaning": "Meaning: The One who judges between His servants in this world and the Hereafter with justice, through His law, His decree and His recompense. In the Qur’an, the name Al-Hakam occurs once and Khayr al-Hakimin (the Best of Judges) 5 times."
+    },
+    {
+      "id": 48,
+      "arabic": "ٱلْرَّؤُوفُ",
+      "name": "Ar-Ra’uf",
+      "meaning": "Meaning: The One of tender compassion (ra’fah), the highest degree of mercy. His compassion embraces all creation in this world, and some of them in the Hereafter. The name Ar-Ra’uf occurs 10 times in the Qur’an."
+    },
+    {
+      "id": 49,
+      "arabic": "ٱلْوَدُودُ",
+      "name": "Al-Wadud",
+      "meaning": "Meaning: The One who loves His prophets, His messengers and their followers, and they love Him in return. He is the Beloved who deserves to be loved by His servant more than his own self, his children and everything dear to him. The name Al-Wadud occurs twice in the Qur’an."
+    },
+    {
+      "id": 50,
+      "arabic": "ٱلْبَرُّ",
+      "name": "Al-Barr",
+      "meaning": "Meaning: The Giver of blessings, both apparent and hidden. No creature could live even for a moment without His kindness and goodness. He multiplies the reward of the Muslims who do good, pardons and forgives the sins of those among them who err, and He is true to His promises. The name Al-Barr occurs once in the Qur’an."
+    },
+    {
+      "id": 51,
+      "arabic": "ٱلْحَلِيمُ",
+      "name": "Al-Halim",
+      "meaning": "Meaning: The Forbearing, who does not hasten to punish His servants for their sins but grants them respite so that they may repent, though He has full power to punish them. The name Al-Halim occurs 11 times in the Qur’an."
+    },
+    {
+      "id": 52,
+      "arabic": "ٱلْغَفُورُ ٱلْغَفَّارُ غَافِرِ الذَّنْب",
+      "name": "Al-Ghafur, Al-Ghaffar, Ghafir adh-Dhanb",
+      "meaning": "Meaning: The One who forgives sins and accepts the repentance of whoever repents. He conceals His servants’ sins and covers them with the veil of His kindness and great mercy. Al-Ghaffar, an intensive form, points to the abundance of His forgiveness. In the Qur’an, the name Al-Ghafur occurs 91 times, Al-Ghaffar 5 times and Ghafir adh-Dhanb (Forgiver of Sin) once."
+    },
+    {
+      "id": 53,
+      "arabic": "ٱلْعَفُوُّ",
+      "name": "Al-‘Afuww",
+      "meaning": "Meaning: The One who erases sins and pardons them. His is the perfect pardon that covers everything that comes from His servants, especially when they do what brings forgiveness: pure monotheism, repentance, seeking forgiveness and righteous deeds. The name Al-‘Afuww occurs 5 times in the Qur’an."
+    },
+    {
+      "id": 54,
+      "arabic": "ٱلتَّوَابُ",
+      "name": "At-Tawwab",
+      "meaning": "Meaning: The One who grants whomever He wills the chance to return to Him and repent after disobedience, accepts it from them, pardons and forgives. The name At-Tawwab occurs 11 times in the Qur’an."
+    },
+    {
+      "id": 55,
+      "arabic": "ٱلْكَرِيمُ الأَكْرَم",
+      "name": "Al-Karim, Al-Akram",
+      "meaning": "Meaning: Al-Karim is the Generous, who does much good, brings great benefit and is kind to His servants without expecting any return. Al-Akram is the One whose goodness exceeds all goodness and whose generosity none can match. In the Qur’an, the name Al-Karim occurs 3 times and Al-Akram once."
+    },
+    {
+      "id": 56,
+      "arabic": "ٱلشَّاكِرُ ٱلشَّكُور",
+      "name": "Ash-Shakir, Ash-Shakur",
+      "meaning": "Meaning: The One who appreciates even a little obedience and rewards it abundantly, who grants immense blessings and is content with little gratitude. In the Qur’an, the name Ash-Shakir occurs twice and Ash-Shakur 4 times."
+    },
+    {
+      "id": 57,
+      "arabic": "ٱلسَّمِيعُ",
+      "name": "As-Sami‘",
+      "meaning": "Meaning: The One whose hearing encompasses every secret and hidden thing. He hears all that His servants say and all that His creatures utter; nothing is hidden from Him. He is the All-Hearing who answers the prayers of those who ask. The name As-Sami‘ occurs 45 times in the Qur’an."
+    },
+    {
+      "id": 58,
+      "arabic": "ٱلْبَصِيرُ",
+      "name": "Al-Basir",
+      "meaning": "Meaning: The One whose sight encompasses everything visible, however hidden or small. He is aware of all things and fully informed of them. The name Al-Basir occurs 42 times in the Qur’an."
+    },
+    {
+      "id": 59,
+      "arabic": "ٱلْشَّهِيدُ",
+      "name": "Ash-Shahid",
+      "meaning": "Meaning: The One from whom nothing is hidden; not even an atom on earth or in the heavens escapes Him. Rather, He witnesses everything, sees it and has perfect knowledge of its every detail. The name Ash-Shahid occurs 18 times in the Qur’an."
+    },
+    {
+      "id": 60,
+      "arabic": "الرَّقِيبُ",
+      "name": "Ar-Raqib",
+      "meaning": "Meaning: The One who watches over all things and preserves them; nothing is hidden from Him. His hearing is perfect, so no sound, open or secret, escapes Him; His sight takes in all that can be seen, and His knowledge encompasses everything. The name Ar-Raqib occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 61,
+      "arabic": "ٱلْقَرِيبُ",
+      "name": "Al-Qarib",
+      "meaning": "Meaning: He is near to everyone through His knowledge and His encompassing, and near to those who worship Him, ask of Him and love Him through His help, His support and His answering of their prayers. The name Al-Qarib occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 62,
+      "arabic": "ٱلْمُجِيبُ",
+      "name": "Al-Mujib",
+      "meaning": "Meaning: The One who responds to the prayer and request of His servant by giving, accepting and answering. Glorified and exalted is He. The name Al-Mujib occurs once in the Qur’an."
+    },
+    {
+      "id": 63,
+      "arabic": "ٱلْمُحِيطُ",
+      "name": "Al-Muhit",
+      "meaning": "Meaning: The One from whose knowledge nothing is absent. He encompasses all things with His knowledge and knows the exact number of everything. The name Al-Muhit occurs 8 times in the Qur’an."
+    },
+    {
+      "id": 64,
+      "arabic": "ٱلْحَسِيبُ",
+      "name": "Al-Hasib",
+      "meaning": "Meaning: The One in whose sufficiency those who trust in Him have full confidence. He knows the state of His servants, keeps account of their deeds and rewards them according to His wisdom and knowledge. He is sufficient for the believers and fulfils their needs. The name Al-Hasib occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 65,
+      "arabic": "ٱلْغَنِيُّ",
+      "name": "Al-Ghaniyy",
+      "meaning": "Meaning: The One who is Self-Sufficient in His very essence and needs no one and nothing, while every being and every person is in need of Him. The name Al-Ghaniyy occurs 18 times in the Qur’an."
+    },
+    {
+      "id": 66,
+      "arabic": "ٱلْوَهَّابُ",
+      "name": "Al-Wahhab",
+      "meaning": "Meaning: The One whose generosity and bounty embrace all creation; He grants whatever He wills to whomever He wills, and among His gifts are guidance, provision and healing. The name Al-Wahhab occurs 3 times in the Qur’an."
+    },
+    {
+      "id": 67,
+      "arabic": "ٱلْمُقِيتُ",
+      "name": "Al-Muqit",
+      "meaning": "Meaning: The Powerful, the Giver of nourishment. In His knowledge, He, glorified be He, determines the needs of His creation, then in His power He sends them what nourishes and preserves them. The name Al-Muqit occurs once in the Qur’an."
+    },
+    {
+      "id": 68,
+      "arabic": "ٱلْقَابِضُ ٱلْبَاسِطُ",
+      "name": "Al-Qabid, Al-Basit",
+      "meaning": "Meaning: The One who withholds provision and takes the souls and the hearts, and the One who extends provision, mercy and hearts; His hands are outstretched to accept the repentance of the believers. These two names are not mentioned in the Noble Qur’an, but they are narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 69,
+      "arabic": "ٱلْمُقَدِّمُ ٱلْمُؤَخِّر",
+      "name": "Al-Muqaddim, Al-Mu’akhkhir",
+      "meaning": "Meaning: Allah is the One who puts everything in its proper place. He brings forward what He wills and holds back what He wills, all according to His wisdom and justice. He determined the measure and decree of all things before He created anything. Whomever He wills, He advances to high ranks and to excellence, and whomever He wills, He holds back by His wisdom and justice. If Allah holds something back, no one can bring it forward, and if He brings it forward, no one can hold it back. These two names are not mentioned in the Noble Qur’an, but they are narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 70,
+      "arabic": "ٱلرَّفِيقُ",
+      "name": "Ar-Rafiq",
+      "meaning": "Meaning: Allah is gentle in His creation, His law and His recompense. He created the world gradually rather than all at once, and revealed His rulings little by little according to His wisdom, in a way that is easy and suitable for His servants. He deals with His servants with gentleness, kindness and patience. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 71,
+      "arabic": "ٱلْمَنَّانُ",
+      "name": "Al-Mannan",
+      "meaning": "Meaning: The One who bestows blessings before the servant even asks. He favours His servants with His gifts and kindness, and grants His friends guidance, success and faith. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 72,
+      "arabic": "ٱلْجَوَادُ",
+      "name": "Al-Jawad",
+      "meaning": "Meaning: The One who has embraced all creation with His blessings and gifts and filled everything with His bounty, generosity and manifold kindness. He singles out His believing servants for many kinds of generosity in this world and the Hereafter. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 73,
+      "arabic": "ٱلْمُحْسِنُ",
+      "name": "Al-Muhsin",
+      "meaning": "Meaning: The Benefactor who, out of His bounty and generosity, grants countless blessings. He created everything in excellence and provided all that exists with being, sustenance, all it needs and guidance. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 74,
+      "arabic": "ٱلسِّتِيرُ",
+      "name": "As-Sittir",
+      "meaning": "Meaning: Allah is the One who constantly conceals the faults and shortcomings of His servants and does not disgrace them before people. Likewise, He loves His servants to conceal their own faults and to keep away from whatever is unbecoming of them and lowers their dignity. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 75,
+      "arabic": "الدَّيَّانُ",
+      "name": "Ad-Dayyan",
+      "meaning": "Meaning: The Ruler and Judge who judges people and repays them according to their deeds. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 76,
+      "arabic": "ٱلشَّافِي",
+      "name": "Ash-Shafi",
+      "meaning": "Meaning: The One who truly knows the illnesses of the body and the heart and their cures, and who alone is able to remove them. There is no healing but His healing, and none but He removes harm. Glorified is He, and His law is a cure and a remedy for humanity. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 77,
+      "arabic": "السَّيِّدُ",
+      "name": "As-Sayyid",
+      "meaning": "Meaning: The Master of creation, and all creatures are His servants: they return to Him, act by His command and take guidance from His word. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 78,
+      "arabic": "الوِتْرُ",
+      "name": "Al-Witr",
+      "meaning": "Meaning: The One, the Unique, who has no partner and no equal. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 79,
+      "arabic": "الْحَيِيُّ",
+      "name": "Al-Hayiyy",
+      "meaning": "Meaning: The modesty of Allah the Most High is an attribute befitting Him, unlike the modesty of His creation: it is the modesty of generosity, kindness, bounty and majesty. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 80,
+      "arabic": "ٱلطَّيِّبُ",
+      "name": "At-Tayyib",
+      "meaning": "Meaning: The One who is pure and free of every imperfection. He is good and His actions are good; His attributes are the best of attributes and His names the best of names. He loves the good and accepts only what is good. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 81,
+      "arabic": "ٱلْمُعْطِي",
+      "name": "Al-Mu‘ti",
+      "meaning": "Meaning: Allah the Most High is truly the Giver. No one can withhold what He has given, and no one can give what He has withheld. Allah’s giving is vast and boundless, free of any limit or condition. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    },
+    {
+      "id": 82,
+      "arabic": "ٱلْجَمِيلُ",
+      "name": "Al-Jamil",
+      "meaning": "Meaning: Al-Jamil means the Beautiful and Good. Allah possesses the attributes of beauty and kindness: He is beautiful in His essence, and His names, attributes and actions are all beautiful and perfect. This name is not mentioned in the Qur’an, but it is narrated in authentic hadiths of the Prophet ﷺ."
+    }
+  ]
+}

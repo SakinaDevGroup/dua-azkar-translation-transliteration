@@ -1,0 +1,113 @@
+{
+  "id": "sakina-ruqyah-en",
+  "name": "Ruqyah with Translation and Transliteration — English",
+  "description": "Ruqyah from the Qur’an and the Sunnah (Al-Fatihah, Ayat al-Kursi, Al-Ikhlas, Al-Falaq, An-Nas and duas for protection): Arabic text, transliteration and English translation.",
+  "section": "ruqyah",
+  "language": "en",
+  "version": "1.0.0",
+  "translator": "SAKINA DevGroup",
+  "translated_from": "tg",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "mirror": "https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "count": 12,
+  "items": [
+    {
+      "id": 1,
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ * الْحَمْدُ لِلَّـهِ رَبِّ الْعَالَمِينَ * الرَّحْمَـٰنِ الرَّحِيمِ * مَالِكِ يَوْمِ الدِّينِ * إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ * اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ * صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+      "transliteration": "Bismillāhi-r-Rahmāni-r-Rahim. Alhamdu lillāhi Rabbi-l-ʿālamin. Ar-Rahmāni-r-Rahim. Māliki yawmi-d-din. Iyyoka naʿbudu wa iyyoka nastaʿin. Ihdina-s-sirāta-l- mustaqim. Sirāta-l-lazina anʿamta ʿalayhim ghayri-l-maghzubi ʿalayhim wala-z-zāllin",
+      "translation": "In the name of Allah, the Most Gracious, the Most Merciful. All praise is for Allah, Lord of the worlds, the Most Gracious, the Most Merciful, Master of the Day of Judgement. You alone we worship and You alone we ask for help. Guide us to the straight path [and keep us firm upon it], the path of those You have blessed [the prophets, the truthful, the martyrs and the righteous], not of those who have earned Your anger [the Jews], nor of those who have gone astray [the Christians].",
+      "source": {
+        "surah": 1,
+        "ayah": "1–7",
+        "text": "Surah Al-Fatihah 1:1–7"
+      }
+    },
+    {
+      "id": 2,
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ ۞ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۞ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۞ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۞ مَنْ ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۞ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۞ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۞ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۞ وَلَا يَئُودُهُ حِفْظُهُمَا ۞ وَهُوَ الْعَلِيُّ الْعَظِيمُ ۞﴾ [البقرة: ٢٥٥]",
+      "transliteration": "Aʿuzu billāhi mina-sh-shaytānir-rajim. Allāhu lā ilāha illā huwa-l-Hayyu-l-Qayyum lā taʿkhuzuhu sinatun(w) wa lā nawm lahu mā fi-s-samāwāti wa mā fi-l-arzi man zallazi yashfaʿu ʿindahu illā biiznihi yaʿlamu mā bayna aydihim wa mā khalfahum wa lā yuhituna bishay-im- min ʿilmihi illā bimā shāa, wasiʿa kursiyyuhu-s-samāwāti wa-l-arza wa lā yau-duhu hifzuhumā wa huwa-l-ʿaliyu-l-ʿazim.",
+      "translation": "Allah: there is no god [worthy of worship] but He, the Ever-Living, the Sustainer of all. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is there that can intercede with Him except by His permission? He knows what is before them and what is behind them, and they encompass nothing of His knowledge except what He wills. His Footstool (Kursi) extends over the heavens and the earth, and preserving them does not tire Him. He is the Most High, the Most Great.\n\nNote:\nThe Prophet ﷺ said: “Whoever recites Ayat al-Kursi in the morning is protected from the evil of the jinn until the evening, and whoever recites it in the evening is protected from them until the morning.”\nThe Prophet ﷺ also said of Ayat al-Kursi: “Whoever recites it after every prayer, nothing prevents him from entering Paradise except death.”",
+      "source": {
+        "surah": 2,
+        "ayah": "255",
+        "text": "Surah Al-Baqarah 2:255"
+      }
+    },
+    {
+      "id": 3,
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۞ اللَّهُ الصَّمَدُ ۞ لَمْ يَلِدْ وَلَمْ يُولَدْ ۞ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ۞﴾ [الإخلاص: ١-٤]",
+      "transliteration": "Bismillāhi-r-Rahmāni-r-Rahim. Qul huwallāhu ahad Allāhu-s-Samad lam yalid wa lam yulad wa lam yaku-l-lahu kufuwan ahad",
+      "translation": "In the name of Allah, the Most Gracious, the Most Merciful. Say: “He is Allah, the One. Allah, the Self-Sufficient [on whom all depend]. He neither begets nor is born, and there is none comparable to Him.”",
+      "source": {
+        "surah": 112,
+        "ayah": "1–4",
+        "text": "Surah Al-Ikhlas 112:1–4"
+      }
+    },
+    {
+      "id": 4,
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۞ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۞ مِن شَرِّ مَا خَلَقَ ۞ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۞ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۞ وَمِن شَرِّ۞ ۞ حَاسِدٍ إِذَا حَسَدَ ۞﴾ [الفلق: ١-٥]",
+      "transliteration": "Bismillāhi-r-Rahmāni-r-Rahim.  Qul aʿuzu birabbi-l-falaq min sharri mā khalaq wa min sharri ghāsiqin izā waqab wa min sharri-n-naffāsāti fi-l-uqadi wa min sharri hāsidin izā hasad",
+      "translation": "In the name of Allah, the Most Gracious, the Most Merciful. Say: “I seek refuge in the Lord of daybreak, from the evil of what He has created, from the evil of darkness when it settles, from the evil of those [sorceresses] who blow on knots, and from the evil of an envier when he envies.”",
+      "source": {
+        "surah": 113,
+        "ayah": "1–5",
+        "text": "Surah Al-Falaq 113:1–5"
+      }
+    },
+    {
+      "id": 5,
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۞ قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۞ مَلِكِ النَّاسِ ۞ إِلَٰهِ النَّاسِ ۞ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۞ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۞ مِنَ الْجِنَّةِ وَالنَّاسِ ﴾ [الناس: ١-٦].",
+      "transliteration": "Bismillāhi-r-Rahmāni-r-Rahim.  Qul aʿuzu birabbi-n-nāsi Maliki-n-nāsi Ilāhi-n-nāsi min sharri-l-waswāsi-l-khannās.  allazi yuwaswisu fi sudiri-n-nāsi mina-l-jinnati wa-n-nāsi",
+      "translation": "In the name of Allah, the Most Gracious, the Most Merciful. Say: “I seek refuge in the Lord of mankind, the King of mankind, the God of mankind, from the evil of the retreating whisperer [who withdraws when Allah is remembered], who whispers into the hearts of mankind, from among the jinn and mankind.”",
+      "source": {
+        "surah": 114,
+        "ayah": "1–6",
+        "text": "Surah An-Nas 114:1–6"
+      }
+    },
+    {
+      "id": 6,
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "transliteration": "Aʿuzu bikalimātillāhi-t-tāmmāti min sharri mā khalaq.",
+      "translation": "I seek refuge in the perfect words of Allah from the evil of what He has created."
+    },
+    {
+      "id": 7,
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+      "transliteration": "Aʿuzu bikalimātillāhi-t-tāmmah, min kulli shaytānin wa hāmmah, wa min kulli ʿaynin lāmmah",
+      "translation": "I seek refuge in the perfect words of Allah from every devil, every poisonous creature and every harmful evil eye."
+    },
+    {
+      "id": 8,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِوَجْهِكَ الْكَرِيمِ وَكَلِمَاتِكَ التَّامَّةِ مِنْ شَرِّ مَا أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ تَكْشِفُ الْمَغْرَمَ وَالْمَأْثَمَ، اللَّهُمَّ لَا يُهْزَمُ جُنْدُكَ، وَلَا يُخْلَفُ وَعْدُكَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ، سُبْحَانَكَ وَبِحَمْدِكَ",
+      "transliteration": "Allāhumma inni aʿuzu biwajhika-l-karim wa kalimātika-t-tāmmah, min sharri mā anta ākhizun(m)-bi-nāsiyatih. Allāhumma anta takshifu-l-maghrama wa-l-maʿsam. Allāhumma lā yuhzamu junduka, wa lā yukhlifu waʿduka, wa lā yanfaʿu za-l-jaddi minka-l-jadd. Subhānaka wa bihamdik",
+      "translation": "O Allah, I seek refuge in Your Noble Face and Your perfect words from the evil of everything whose forelock You hold. O Allah, You remove the burden of debt and sin. O Allah, Your army is never defeated, Your promise is never broken, and the wealth of the wealthy is of no avail before You. Glory and praise be to You."
+    },
+    {
+      "id": 9,
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ، مِنْ شَرِّ مَا خَلَقَ وَذَرَأَ وَبَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ يَا رَحْمَـٰنُ",
+      "transliteration": "Aʿuzu bikalimātillāhi-t- tāmmāti-l-lati lā yujāwizuhunna barrun wa lā fājir, min sharri mā khalaqa wa zaraʿa wa baraʿa, wa min sharri mā yanzilu mina-s -samā, wa min sharri mā yaʿruju fihā, wa min sharri mā zaraʿa fi-l-arz, wa min sharri mā yakhruju minhā, wa min sharri fitani-l -layli wa-n-nahār, wa min sharri kulli tāriqin illā tāriqan yatruqu bi-khayrin yo Rahmān",
+      "translation": "I seek refuge in the perfect words of Allah, which neither the righteous nor the wicked can exceed, from the evil of what He has created, brought into being and made; from the evil of what descends from the sky and the evil of what ascends to it; from the evil of what He has spread on the earth and the evil of what comes out of it; from the evil of the trials of night and day; and from the evil of every visitor by night, except one who comes with good, O Most Merciful."
+    },
+    {
+      "id": 10,
+      "arabic": "أَعُوذُ بِكَلِمَـاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُون",
+      "transliteration": "Aʿuzu bikalimātillāhi tāmmāti, min ghazabihi wa ʿiqābih, wa sharri ʿibādih, wa min hamazāti-sh-shayātin, wa an yahzurun",
+      "translation": "I seek refuge in the perfect words of Allah from His anger and His punishment, from the evil of His servants, from the whisperings of the devils and from their coming near me."
+    },
+    {
+      "id": 11,
+      "arabic": "بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+      "transliteration": "Bismillāhi-l-lazi lā yazurru maʿa-smihi shay-un fil-arzi wa lā fi-s-samā.",
+      "translation": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm."
+    },
+    {
+      "id": 12,
+      "arabic": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ",
+      "transliteration": "Allāhumma Rabba-s-samāwāti-s-sabʿi wa Rabba-l-arzi wa Rabba-l-ʿarshi-l-ʿazim. Rabbanā wa Rabba kulli shay'. Fāliqa-l-habbi wa-n-nawā, wa munzila-t-Tawrāti wa-l-Injili wa-l-Furqān. Aʿuzu bika min sharri kulli shay-in anta ākhizun(m)- bināsiyatih. Allāhumma anta-l-Awwalu, falaysa qablaka shay'. Wa anta-l-Ākhiru, falaysa baʿdaka shay'. Wa anta-z-Zāhiru, falaysa fawqaka shay'. Wa anta-l-Bātinu, falaysa dunaka shay'",
+      "translation": "O Allah, Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and the Lord of all things, Splitter of the seed and the date-stone, Revealer of the Torah, the Gospel and the Criterion (the Qur’an)! I seek refuge in You from the evil of everything whose forelock You hold. O Allah, You are the First, and there is nothing before You; You are the Last, and there is nothing after You; You are the Manifest, and there is nothing above You; You are the Hidden, and there is nothing closer than You."
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "sakina-khatm-quran-dua-en",
+  "name": "Khatm al-Quran Dua with Translation and Transliteration — English",
+  "description": "The dua for completing the Qur’an (khatm) in two versions: Arabic text, transliteration and English translation.",
+  "section": "khatm",
+  "language": "en",
+  "version": "1.0.0",
+  "translator": "SAKINA DevGroup",
+  "translated_from": "tg",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "mirror": "https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "count": 57,
+  "items": [
+    {
+      "id": 1,
+      "title": "Standard",
+      "parts": [
+        {
+          "arabic": "اللَّهُمَّ ارْحَمْنِي بالقُرْءَانِ وَاجْعَلهُ لِي إِمَاماً وَنُوراً وَهُدًى وَرَحْمَةً ۞",
+          "transliteration": "Allāhumma-rhamni bil-Qurʿāni wajʿalhu li imāman wa nuran wa hudan wa rahmatan ۞",
+          "translation": "O Allah, have mercy on me through the Qur’an, and make it for me a leader, a light, guidance and mercy. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ ذَكِّرْنِي مِنْهُ مَانَسِيتُ وَعَلِّمْنِي مِنْهُ مَاجَهِلْتُ وَارْزُقْنِي تِلاَوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ وَاجْعَلْهُ لِي حُجَّةً يَارَبَّ العَالَمِينَ ۞",
+          "transliteration": "Allāhumma zakkirni minhu mā nasitu wa allimni minhu mā jahiltu warzuqni tilāwatakhu ānāal-layli wa atrāfan-nahāri wajʿalhu li hujjatan yo Rabbal-ʿālamin ۞",
+          "translation": "O Allah, remind me of what I have forgotten of it, teach me what I do not know of it, grant me its recitation in the hours of the night and at the ends of the day, and make it a proof in my favour, O Lord of the worlds. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي وَاجْعَلِ الحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ وَاجْعَلِ المَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ ۞",
+          "transliteration": "Allāhumma aslih li diniyal-lazī huwa ismatu amri wa aslih li dunyayaya-llatī fihā maʿāshi wa aslih li ākhirati-llatī fihā maʿādi wajʿalil hayota ziyodatan li fi kulli khayr wajʿalil mawta rāhatan li min kulli sharr ۞",
+          "translation": "O Allah, set right for me my religion, which is the safeguard of my affairs; set right for me my worldly life, in which is my livelihood; and set right for me my Hereafter, to which is my return. Make life for me an increase in every good, and make death for me a relief from every evil. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْ خَيْرَ عُمْرِي آخِرَهُ وَخَيْرَ عَمَلِي خَوَاتِمَهُ وَخَيْرَ أَيَّامِي يَوْمَ أَلْقَاكَ فِيهِ ۞",
+          "transliteration": "Allāhummajʿal khayra umri ākhirahu wa khayra amali khawātimahu wa khayra ayyomi yawma alqāka fih ۞",
+          "translation": "O Allah, make the best part of my life its end, the best of my deeds their conclusion, and the best of my days the day I meet You. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِيشَةً هَنِيَّةً وَمِيتَةً سَوِيَّةً وَمَرَدًّا غَيْرَ مُخْزٍ وَلاَ فَاضِحٍ ۞",
+          "transliteration": "Allāhumma inni asʿaluka ʿishatan haniyya wa miytatan sawiyya wa maraddan ghayra mukhzin wa lā fāzih ۞",
+          "translation": "O Allah, I ask You for a pure and pleasant life, a peaceful and upright death, and a return free of humiliation and disgrace. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ المَسْأَلَةِ وَخَيْرَ الدُّعَاءِ وَخَيْرَ النَّجَاحِ وَخَيْرَ العِلْمِ وَخَيْرَ العَمَلِ وَخَيْرَ الثَّوَابِ وَخَيْرَ الحَيَاةِ وَخَيْرَ المَمَاتِ وَثَبِّتْنِي وَثَقِّلْ مَوَازِينِي وَحَقِّقْ إِيمَانِي وَارْفَعْ دَرَجَتِي وَتَقَبَّلْ صَلاَتِي وَاغْفِرْ خَطِيئَاتِي وَأَسْأَلُكَ العُلَا مِنَ الجَنَّةِ ۞",
+          "transliteration": "Allāhumma inni asʿaluka khayral masʿala wa khayrad duʿā wa khayran najāh wa khayral ilm wa khayral amal wa khayras sawāb wa khayral hayot wa khayral mamāt wa sabbitni wa saqqil mawāzini wa haqqiq imāni warfaʿ darajati wa taqabbal salāti waghfir khatiiāti wa asʿalukal ʿulā minal janna ۞",
+          "translation": "O Allah, I ask You for the best of requests, the best of supplications, the best of success, the best of knowledge, the best of deeds, the best of rewards, the best of life and the best of death. Make me firm, make my scales heavy, perfect my faith, raise my rank, accept my prayer, forgive my sins and grant me the highest Paradise. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ وَعَزَائِمَ مَغْفِرَتِكَ وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ وَالغَنِيمَةَ مِنْ كُلِّ بِرٍّ وَالفَوْزَ بِالجَنَّةِ وَالنَّجَاةَ مِنَ النَّارِ ۞",
+          "transliteration": "Allāhumma inni asʿaluka mujibati rahmatika wa azāima maghfiratіka was-salāmata min kulli ism wa ghanimata min kulli birr wal fawza bil janna wan-najāta minan-nār ۞",
+          "translation": "O Allah, I ask You for all that brings Your mercy and all that secures Your forgiveness, for safety from every sin, a share of every good, the winning of Paradise and salvation from the Fire. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الأُمُورِ كُلِّهَا وَأجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الآخِرَةِ ۞",
+          "transliteration": "Allāhumma ahsin āqibatanā fil umuri kullihā wa ajirnā min khizyid-dunyo wa azābil ākhira ۞",
+          "translation": "O Allah, make good the outcome of all our affairs, and protect us from disgrace in this world and from the punishment of the Hereafter. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ وَمِنَ اليَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا وَمَتِّعْنَا بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّتِنَا مَا أَحْيَيْتَنَا وَاجْعَلْهُ الوَارِثَ مِنَّا وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا وَانْصُرْنَا عَلَى مَنْ عَادَانَا وَلَا تَجْعَلْ مُصِيبَتَنَا فِي دِينِنَا وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا وَلَا مَبْلَغَ عِلْمِنَا وَلَا تُسَلِّطْ عَلَيْنَا مَنْ لَا يَرْحَمُنَا ۞",
+          "transliteration": "Allāhumma iqsim lanā min khashyatika mā tahulu bihi bayna nā wa bayna maʿsiyatik wa min tāʿatika mā tuballighunā bihi jannatak wa minal yaqin mā tuhawwinu bihi alaynā masāibad-dunyo wa mattiʿnā biasmāʿinā wa absārinā wa quwwatin mā ahyaytanā wajʿalhul wārisa minnā wajʿal saʿranā alā man zālamanā wansurnā alā man ʿādanā wa lā tajʿal musibatanā fi dininā wa lā tajʿalid-dunyo akbara hamminā wa lā mablaga ilminā wa lā tusallit alaynā man lā yarhamnā ۞",
+          "translation": "O Allah, grant us such fear of You as will stand between us and disobeying You, such obedience to You as will bring us to Your Paradise, and such certainty as will make the hardships of this world easy for us. Let us enjoy our hearing, our sight and our strength for as long as You keep us alive, and make them remain with us to the end. Take our revenge on those who wrong us and help us against our enemies. Let not our misfortune be in our religion, let not this world be our greatest concern, and do not give power over us to those who show us no mercy. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ وَلَا هَمًّا إِلَّا فَرَّجْتَهُ وَلَا دَيْنًا إِلَّا قَضَيْتَهُ وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالآخِرَةِ إِلَّا قَضَيْتَهَا يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma lā tadaʿ lanā zanban illā ghafartuhu wa lā hamman illā farrajtahu wa lā daynan illā qazaytahu wa lā hājatan min hawāijid-dunyo wal ākhira illā qazaytahā yo Arhamar-rāhimin ۞",
+          "translation": "O Allah, leave us no sin but that You forgive it, no worry but that You relieve it, no debt but that You settle it, and no need of this world or the Hereafter but that You fulfil it, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ وَصَلَّى اللهُ عَلَى سَيِّدِنَا وَنَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ الأَخْيَارِ وَسَلَّمَ تَسْلِيمًا كَثِيرًا.",
+          "transliteration": "Rabbanā ātinā fid-dunyo hasana wa fil ākhirati hasana wa qinā azāban-nār wa sallallāhu alā sayyidinā wa nabiyinā Muhammadin wa alā ālihi wa ashābihil akhyor wa sallama tasliman kasirā.",
+          "translation": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire. And may Allah send blessings and peace upon our master and prophet Muhammad, and upon his family and his noble companions."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Meccan",
+      "parts": [
+        {
+          "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ عَلَى التَّمَامِ، وَلَكَ الْحَمْدُ عَلَى الْخِتَامِ. لَكَ الْحَمْدُ أَنْتَ قُلْتَ وَقَوْلُكَ الْحَقُّ الْمُبِينُ: «قُلْ صَدَقَ اللّٰهُ ۗ فَاتَّبِعُوا مِلَّةَ إِبْرَاهِيمَ»، وَمَنْ أَصْدَقُ مِنَ اللّٰهِ قِيلًا، وَمَنْ أَصْدَقُ مِنَ اللّٰهِ حَدِيثًا. ۞",
+          "transliteration": "Allāhumma laka-l-hamdu ʿalā-t-tamām, wa laka-l-hamdu ʿalā-l-khitām. Laka-l-hamdu Anta qulta wa qawluka-l-haqqu-l-mubin: «Qul sadaqallāhu fa-ttabiʿū millata Ibrāhim», wa man asdaqu minallāhi qilā, wa man asdaqu minallāhi hadisā. ۞",
+          "translation": "O Allah, to You belongs praise for bringing (this recitation) to its end, and to You belongs praise for its completion. Praise be to You: You have said, and Your word is the clear truth, “Say: Allah has spoken the truth, so follow the religion of Ibrahim.” Who is truer in speech than Allah, and whose words are more truthful than Allah’s?! ۞"
+        },
+        {
+          "arabic": "وَنَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ، الْمُتَوَحِّدُ فِي الْجَلَالِ بِكَمَالِ الْجَمَالِ تَعْظِيمًا وَتَكْبِيرًا، الْمُتَفَرِّدُ بِتَصْرِيفِ الْأَحْوَالِ عَلَى التَّفْصِيلِ وَالْإِجْمَالِ تَقْدِيرًا وَتَدْبِيرًا، الْمُتَعَالِي بِعَظَمَتِهِ وَمَجْدِهِ، الَّذِي نَزَّلَ الْفُرْقَانَ عَلَىٰ عَبْدِهِ لِيَكُونَ لِلْعَالَمِينَ نَذِيرًا ۞",
+          "transliteration": "Wa nashhadu al-lā ilāha illallāh, al-mutawahhidu fi-l-jalāli bikamāli-l-jamāl, taʿziman wa takbirā. Al-mutafarridu bitasrifi-l-ahwāli ʿala-t-tafsili wa-l-ijmāl, taqdiran wa tadbirā. Al-mutaʿālī biʿazamatihī wa majdih, allazī nazzala-l-furqāna ʿalā ʿabdihī liyakuna li-l-ʿālamina nazirā. ۞",
+          "translation": "We bear witness that there is no god worthy of worship but Allah, unique in majesty and in perfect beauty, whom we revere and magnify; the One who alone changes all states by His decree and design; the One exalted in His greatness and glory; the One who sent down the Criterion (the Qur’an) to His servant so that he may be a warner to the worlds. ۞"
+        },
+        {
+          "arabic": "وَنَحْنُ عَلَىٰ مَا قَالَ رَبُّنَا وَخَالِقُنَا مِنَ الشَّاهِدِينَ، وَلِمَا أَوْجَبَ وَأَلْزَمَ غَيْرُ جَاحِدِينَ، وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ ۞",
+          "transliteration": "Wa nahnu ʿalā mā qāla Rabbunā wa Khāliqunā mina-sh-shāhidin, wa limā awjaba wa alzama ghayru jāhidin, wa-l-hamdu lillāhi Rabbi-l-ʿālamin. ۞",
+          "translation": "We are among those who bear witness to what our Lord and Creator has said, and we do not deny what He has made obligatory and binding. And all praise belongs to Allah, Lord of the worlds. ۞"
+        },
+        {
+          "arabic": "وَصَلَوَاتُ اللّٰهِ وَسَلَامُهُ عَلَىٰ خَاتَمِ النَّبِيِّينَ، وَأَشْرَفِ الْمُرْسَلِينَ، نَبِيِّنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ الطَّيِّبِينَ الطَّاهِرِينَ، وَصَحَابَتِهِ الْغُرِّ الْمَيَامِينِ، وَزَوْجَاتِهِ الطَّاهِرَاتِ أُمَّهَاتِ الْمُؤْمِنِينَ، وَالتَّابِعِينَ وَمَنْ تَبِعَهُمْ بِإِحْسَانٍ إِلَىٰ يَوْمِ الدِّينِ ۞",
+          "transliteration": "Wa salawātu-llāhi wa salāmuhu ʿalā khātami-n-nabiyyin, wa ashrafi-l-mursalin, nabiyyinā Muhammadin wa ʿalā ālihi-t-tāyyibina-t-tāhirin, wa sahābatihi-l-ghurri-l-mayyomin, wa zawjātihi-t-tāhirāt ummahāti-l-muʿminin, wa-t-tābiʿina wa man tabiʿahum bi-ihsānin ilā yawmi-d-din. ۞",
+          "translation": "May the blessings and peace of Allah be upon the Seal of the Prophets and the noblest of the Messengers, our Prophet Muhammad, and upon his good and pure family, his noble and radiant companions, his pure wives, the Mothers of the Believers, the Successors, and all who follow them in goodness until the Day of Resurrection. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ عَلَىٰ نِعَمِكَ الْعَظِيمَةِ، وَآلَائِكَ الْجَسِيمَةِ. لَكَ الْحَمْدُ كَمَا هَدَيْتَنَا لِلْإِسْلَامِ، وَعَلَّمْتَنَا الْحِكْمَةَ وَالْقُرْآنَ. وَلَكَ الْحَمْدُ عَلَىٰ مَا يَسَّرْتَ مِنْ صِيَامِ شَهْرِ رَمَضَانَ وَقِيَامِهِ، وَتِلَاوَةِ كِتَابِكَ الْعَزِيزِ، الَّذِي لَا يَأْتِيهِ الْبَاطِلُ مِنْ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِ، تَنْزِيلٌ مِنْ حَكِيمٍ حَمِيدٍ ۞",
+          "transliteration": "Allāhumma laka-l-hamdu ʿalā niʿamika-l-ʿazimati, wa ālāika-l-jasimah. Laka-l-hamdu kamā hadaytanā li-l-islām, wa ʿallamtanā-l-hikmata wa-l-qurʿān. Wa laka-l-hamdu ʿalā mā yassarta min siyomi shahri Ramazāna wa qiyomih, wa tilāwati kitābika-l-ʿaziz, allazī lā yaʿtihi-l-bātilu min bayni yadayhi wa lā min khalfih, tanzilun min Hakimin Hamid. ۞",
+          "translation": "O Allah, to You belongs praise for Your immense blessings and abundant favours. To You belongs praise for guiding us to Islam and teaching us wisdom and the Qur’an. And to You belongs praise for making easy for us the fasting of the blessed month of Ramadan, its night prayers, and the recitation of Your noble Book, the Qur’an, which falsehood cannot approach from before it or from behind it, a revelation from the All-Wise, the Praiseworthy. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ إِنَّا عَبِيدُكَ بَنُو عَبِيدِكَ بَنُو إِمَائِكَ، نَوَاصِينَا بِيَدِكَ، مَاضٍ فِينَا حُكْمُكَ، عَدْلٌ فِينَا قَضَاؤُكَ. نَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ: أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، وَسَابِقَنَا وَقَائِدَنَا إِلَيْكَ، وَإِلَىٰ رِضْوَانِكَ، وَإِلَىٰ جَنَّاتِكَ جَنَّاتِ النَّعِيمِ ۞",
+          "transliteration": "Allāhumma innā ʿabiduka, banu ʿabidika, banu imāika, nawāsinā bi-yadika, māzin finā hukmuka, ʿadlun finā qazāuka. Nasʿaluka bi-kulli ismin huwa laka, sammayta bihī nafsaka, aw anzaltahu fī kitābika, aw ʿallamtahu ahadan min khalqika, awi-staʿsarta bihī fī ʿilmi-l-ghaybi ʿindaka: an tajʿala-l-Qurʿāna-l-ʿazima rabiʿa qulubinā, wa nura sudurinā, wa jalāa ahzāninā, wa zahāba humuminā wa ghumuminā. Wa sāiqanā wa qāidanā ilayka, wa ilā rizwānika, wa ilā jannātika — jannāti-n-naʿim. ۞",
+          "translation": "O Allah, we are Your servants, sons of Your servants, sons of Your maidservants. Our forelocks are in Your hand, Your judgement over us is ever executed, and Your decree concerning us is just. We ask You by every name that is Yours, with which You have named Yourself, or revealed in Your Book, or taught to any of Your creation, or kept in the knowledge of the unseen with You, to make the Mighty Qur’an the spring of our hearts, the light of our breasts, the departure of our sorrows and the release of our worries and anxieties; and to make it our leader and guide to You, to Your pleasure and to Your Gardens, the Gardens of Bliss. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ ذَكِّرْنَا مِنْهُ مَا نُسِّينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ عَلَى الْوَجْهِ الَّذِي يُرْضِيكَ عَنَّا. اَللّٰهُمَّ اجْعَلْنَا مِمَّنْ يُحِلُّ حَلَالَهُ، وَيُحَرِّمُ حَرَامَهُ، وَيَعْمَلُ بِمُحْكَمِهِ، وَيُؤْمِنُ بِمُتَشَابِهِهِ، وَيَتْلُوهُ حَقَّ تِلَاوَتِهِ ۞",
+          "transliteration": "Allāhumma zakkirnā minhu mā nussinā, wa ʿallimnā minhu mā jahilnā, wa-rzuqnā tilāwatahu ānāa-l-layli wa atrāfa-n-nahār ʿala-l-wajhi-l-lazī yurzika ʿannā. Allāhumma-jʿalnā mimman yuhillu halālahu wa yuharrimu harāmahu wa yaʿmalu bi-muhkamihī wa yuʿminu bi-mutashābihihī wa yatluhu haqqa tilāwatih. ۞",
+          "translation": "O Allah, remind us of what we have forgotten of the Qur’an, teach us what we do not know of it, and grant us its recitation in the hours of the night and at the ends of the day in a way that pleases You. O Allah, make us among those who hold lawful what it makes lawful and unlawful what it makes unlawful, who act upon its clear verses, believe in its ambiguous verses, and recite it as it truly deserves to be recited. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْنَا مِمَّنْ يُقِيمُ حُرُوفَهُ وَحُدُودَهُ وَلَا تَجْعَلْنَا مِمَّنْ يُقِيمُ حُرُوفَهُ وَيُضَيِّعُ حُدُودَهُ. اَللّٰهُمَّ اجْعَلْنَا مِنْ أَهْلِ الْقُرْآنِ الَّذِينَ هُمْ أَهْلُكَ وَخَاصَّتُكَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ. اَللّٰهُمَّ اجْعَلْهُ شَفِيعًا لَنَا، وَحُجَّةً لَنَا لَا حُجَّةً عَلَيْنَا بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-jʿalnā mimman yuqimu hurufahu wa hududah, wa lā tajʿalnā mimman yuqimu hurufahu wa yuzayyiʿu hududah. Allāhumma-jʿalnā min ahli-l-Qurʿān allazina hum ahluka wa khāssatuk, yo Za-l-jalāli wa-l-ikrām. Allāhumma-jʿalhu shafiʿan lanā wa hujjatan lanā, wa lā tajʿalhu hujjatan ʿalaynā, bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, make us among those who uphold its letters and its limits, and do not make us among those who uphold its letters but neglect its limits. O Allah, make us among the people of the Qur’an, who are Your people and Your chosen ones, O Possessor of Majesty and Honour. O Allah, make the Qur’an an intercessor for us and a proof in our favour, not a proof against us, by Your mercy, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ لِقُلُوبِنَا ضِيَاءً، وَلِأَبْصَارِنَا جِلَاءً، وَلِأَسْقَامِنَا دَوَاءً، وَلِذُنُوبِنَا مُمَحِّصًا، وَعَنِ النَّارِ مُخَلِّصًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-jʿali-l-Qurʿāna-l-ʿazima li-qulubinā ziyoan, wa li-absārinā jilāan, wa li-asqāminā dawāan, wa li-zunubinā mumahhisan, wa ʿani-n-nāri mukhallisān, bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, make the Mighty Qur’an a radiance for our hearts, a clarity for our eyes, a cure for our illnesses, a purification of our sins and a rescue from the Fire, by Your mercy, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ أَلْبِسْنَا بِهِ الْحُلَلَ، وَأَسْكِنْنَا بِهِ الظُّلَلَ، وَزِدْنَا بِهِ مِنَ النِّعَمِ، وَادْفَعْ بِهِ عَنَّا النِّقَمَ، وَاجْعَلْنَا بِهِ عِنْدَ الْجَزَاءِ مِنَ الْفَائِزِينَ، وَعِنْدَ النَّعْمَاءِ مِنَ الشَّاكِرِينَ، وَعِنْدَ الْبَلَاءِ مِنَ الصَّابِرِينَ. وَلَا تَجْعَلْنَا مِمَّنِ اسْتَهْوَتْهُ الشَّيَاطِينُ فَشَغَلَتْهُ بِالدُّنْيَا عَنِ الدِّينِ ۞",
+          "transliteration": "Allāhumma albisnā bihi-l-hulal, wa askinnā bihi-z-zulal, wa zidnā bihī mina-n-niʿam, wa-dfaʿ bihī ʿannā-n-niqam. Wa-jʿalnā bihī ʿinda-l-jazāi mina-l-fāizin, wa ʿinda-n-naʿmāi mina-sh-shākirin, wa ʿinda-l-balāi mina-s-sābirin. Wa lā tajʿalnā mimmani-stahwathu-sh-shayyotinu fa-shaghalathu bi-d-dunyo ʿani-d-din. ۞",
+          "translation": "O Allah, through it clothe us in garments of honour, through it shelter us in the shade of safety, through it increase our blessings, and through it ward off from us trials and punishments. Through it make us among the successful on the Day of Reckoning, the grateful in times of blessing and the patient in times of hardship. And do not make us among those whom the devils have led astray and whom worldly affairs have distracted from Your religion. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ انْفَعْنَا وَارْفَعْنَا بِالْقُرْآنِ الْعَظِيمِ، الَّذِي رَفَعْتَ مَكَانَهُ، وَبَيَّنْتَ بُرْهَانَهُ، وَأَيَّدْتَ سُلْطَانَهُ، وَقُلْتَ يَا أَعَزَّ مِنْ قَائِلٍ سُبْحَانَهُ: «فَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ * ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ». أَحْسَنِ كُتُبِكَ نِظَامًا، وَأَفْصَحِهَا كَلَامًا، وَأَبْيَنُهَا حَلَالًا وَحَرَامًا. مُحْكَمُ الْبَيَانِ، ظَاهِرُ الْبُرْهَانِ، مَحْرُوسٌ مِنَ الزِّيَادَةِ وَالنُّقْصَانِ. فِيهِ وَعْدٌ وَوَعِيدٌ، وَتَخْوِيفٌ وَتَهْدِيدٌ. لَا يَأْتِيهِ الْبَاطِلُ مِنْ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِ، تَنْزِيلٌ مِنْ حَكِيمٍ حَمِيدٍ ۞",
+          "transliteration": "Allāhumma-nfaʿnā wa-rfaʿnā bi-l-Qurʿāni-l-ʿazim, allazī rafaʿta makānah, wa bayyanta burhānah, wa ayyadta sultānah. Wa qulta yo aʿazza min qāilin Subhānah: «Fa-izā qaraʿnāhu fa-ttabiʿ Qurʿānah, summa inna ʿalaynā bayonah». Ahsanu kutubika nizāman, wa afsahu kalāman, wa abyanahā halālan wa harāman. Muhkamu-l-bayon, zāhiru-l-burhān, mahrusun mina-z-ziyodati wa-n-nuqsān. Fīhi waʿdun wa waʿid, wa takhwifun wa tahdid. Lā yaʿtihi-l-bātilu min bayni yadayhi wa lā min khalfih, tanzilun min Hakimin Hamid. ۞",
+          "translation": "O Allah, benefit us and elevate us through the Mighty Qur’an, whose station You have raised, whose proof You have made clear and whose power You have established. You have said, O Most Noble of those who speak: “So when We have recited it, follow its recitation. Then upon Us is its explanation.” It is the finest of Your books in arrangement, the clearest in speech and the most evident in explaining the lawful and the unlawful. Its exposition is firm and its proof is plain. It is protected from addition and omission. In it are promise and warning, admonition and caution. Falsehood cannot approach it from before it or from behind it; it is a revelation from the All-Wise, the Praiseworthy. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ أَوْجِبْ لَنَا بِهِ الشَّرَفَ الْمَزِيدَ. اَللّٰهُمَّ وَفِّقْنَا لِكُلِّ عَمَلٍ صَالِحٍ رَشِيدٍ. يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا ذَا الطَّوْلِ وَالْإِنْعَامِ، وَأَلْحِقْنَا بِكُلِّ بَرٍّ سَعِيدٍ. اَللّٰهُمَّ اجْعَلْنَا بِتِلَاوَةِ كِتَابِكَ مُنْتَفِعِينَ، وَإِلَىٰ لَذِيذِ خِطَابِهِ مُسْتَمِعِينَ، وَلِأَوَامِرِهِ وَنَوَاهِيهِ خَاضِعِينَ، وَعِنْدَ خَتْمِهِ مِنَ الْفَائِزِينَ، وَلَكَ فِي جَمِيعِ شُهُورِنَا ذَاكِرِينَ، وَلَكَ فِي جَمِيعِ أُمُورِنَا رَاجِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma awjib lanā bihi-sh-sharafa-l-mazid. Allāhumma waffiqnā li-kulli ʿamalin sālihin rashid, yo Za-l-jalāli wa-l-ikrām, yo Za-t-tāwli wa-l-inʿām. Wa alhiqnā bi-kulli barrin saʿid. Allāhumma-jʿalnā bi-tilāwati kitābika muntafiʿin, wa ilā lazizi khitābihī mustamiʿin, wa li-awāmirihī wa nawāhihī khāziʿin, wa ʿinda khatmihī mina-l-fāizin. Wa laka fī jamiʿi shuhurinā zākirin, wa laka fī jamiʿi umurinā rājin, bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, grant us through it ever-increasing honour. O Allah, guide us to every righteous and sound deed. O Possessor of Majesty and Honour, O Possessor of Bounty and Blessings, join us with every righteous and blessed person. O Allah, make us among those who benefit from reciting Your Book, who listen to its sweet words, who obey its commands and prohibitions, and who are among the successful at its completion. Make us among those who remember You in all our months, and among those who hope for Your mercy in all our affairs, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ انْقُلْنَا بِالْقُرْآنِ الْكَرِيمِ مِنَ الشَّقَاءِ إِلَى السَّعَادَةِ، وَمِنَ الْفَقْرِ إِلَى الْغِنَى، وَمِنَ الضَّعْفِ إِلَى الْقُوَّةِ، وَمِنَ الذِّلَّةِ إِلَى الْعِزِّ، وَمِنْ أَنْوَاعِ الشَّرِّ كُلِّهَا إِلَى أَنْوَاعِ الْخَيْرِ كُلِّهَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-nqulnā bi-l-Qurʿāni-l-karim mina-sh-shaqāi ila-s-saʿādah, wa mina-l-faqri ila-l-ghinā, wa mina-z-zaʿfi ila-l-quwwah, wa mina-z-zillati ila-l-ʿizzah. Wa min anwāʿi-sh-sharri kullihā ilā anwāʿi-l-khayri kullihā, bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, through the Noble Qur’an move us from misery to happiness, from poverty to wealth, from weakness to strength, from humiliation to honour, and from every kind of evil to every kind of good, by Your mercy, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ يَا سَامِعَ الصَّوْتِ، وَيَا كَاسِيَ الْعِظَامِ لَحْمًا بَعْدَ الْمَوْتِ، صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَلَا تَدَعْ لَنَا فِي مَقَامِنَا هٰذَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا كَرْبًا إِلَّا نَفَّسْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ هِيَ لَكَ رِضًا وَلَنَا فِيهَا صَلَاحٌ إِلَّا أَعَنْتَنَا عَلَى قَضَائِهَا وَيَسَّرْتَهَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma yo Sāmiʿa-s-sawt, wa yo Kāsiya-l-ʿizāmi lahman baʿda-l-mawt, salli ʿalā nabiyyinā Muhammad. Wa lā tadaʿ lanā fī maqāminā hazā zanban illā ghafartah, wa lā hamman illā farrajtah, wa lā karban illā nafastah, wa lā daynan illā qazaytah, wa lā marizan illā shafaytah. Wa lā hājatan min hawāiji-d-dunyo wa-l-ākhirati hiya laka rizan wa lanā fihā sālāh, illā aʿantanā ʿala qazāihā wa yassartahā, bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah! O Hearer of every voice, O You who clothe bones with flesh after death! Send blessings upon our Prophet Muhammad. In this gathering of ours, leave no sin but that You forgive it, no worry but that You remove it, no hardship but that You ease it, no debt but that You settle it, no sick person but that You heal them, and no need of this world or the Hereafter in which there is Your pleasure and good for us but that You help us fulfil it and make it easy for us, by Your mercy, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "إِلٰهَنَا، إِلٰهَنَا، إِلٰهَنَا، قَدْ حَضَرْنَا خَتْمَ كِتَابِكَ، وَأَنَخْنَا مَطَايَانَا بِبَابِكَ، فَلَا تَطْرُدْنَا عَنْ جَنَابِكَ، فَإِنْ طَرَدْتَنَا فَإِنَّهُ لَا حَوْلَ لَنَا وَلَا قُوَّةَ إِلَّا بِكَ لَا إِلٰهَ إِلَّا اللّٰهُ عَدَدَ مَا مَشَى فَوْقَ السَّمَاوَاتِ وَالْأَرَضِينَ وَدَرَجَ، وَالْحَمْدُ لِلّٰهِ الَّذِي بِيَدِهِ مَفَاتِيحُ الْفَرَجِ. يَا فَرَجَنَا، يَا فَرَجَنَا، يَا فَرَجَنَا إِذَا أُغْلِقَتِ الْأَبْوَابُ، وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ، وَحِيلَ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ۞",
+          "transliteration": "Ilāhanā, Ilāhanā, Ilāhanā! Qad hazarnā khatma kitābika, wa anakhnā matāyānā bi-bābika, fa-lā tatrudnā ʿan janābika; fa-in taradtanā fa-innahu lā hawla lanā wa lā quwwata illā bika. Lā ilāha illallāhu ʿadada mā māshā fawqa-s-samāwāti wa-l-arazin wa daraj; wa-l-hamdu lillāhi-l-lazī bi-yadihī mafātihu-l-faraj. Yo farajanā, yo farajanā, yo farajanā! Izā ughliqati-l-abwāb, wa yo rajāanā izā inqataʿati-l-asbāb, wa hila baynanā wa bayna-l-ahli wa-l-ashāb. ۞",
+          "translation": "O our God, O our God, O our God! We have come to the completion of Your Book and stood at Your door, so do not turn us away from Your door. If You turn us away, we have no might and no power except through You. There is no god but Allah, as many times as all that has passed over the heavens and the earth. And praise be to Allah, in whose hand are the keys of relief. O our relief, O our relief, O our relief when the doors are closed; and O our hope when all means are cut off and we are parted from family and loved ones. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اغْفِرْ لِلْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَأَلِّفْ بَيْنَ قُلُوبِهِمْ، وَاهْدِهِمْ سُبُلَ السَّلَامِ، وَجَنِّبْهُمُ الْفَوَاحِشَ وَالْفِتَنَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ، وَاجْعَلْهُمْ شَاكِرِينَ لِنِعَمِكَ مُثْنِينَ بِهَا عَلَيْكَ قَابِلِيهَا وَأَتِمَّهَا عَلَيْهِمْ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-ghfir li-l-muslimina wa-l-muslimāt, wa allif bayna qulubihim, wa-hdihim subula-s-salām. Wa jannibhumu-l-fawāhisha wa-l-fitana mā zahara minhā wa mā batan. Wa-jʿalhum shākirina li-niʿamika musnī bihā ʿalayka qābilī hā, wa atimmāhā ʿalayhim bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, forgive the Muslim men and women, bring their hearts together, guide them to the paths of peace, and protect them from indecencies and trials, both open and hidden. Make them grateful for Your blessings, praising You for them and accepting them, and complete Your blessings upon them by Your mercy, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اغْفِرْ لِجَمِيعِ مَوْتَى الْمُسْلِمِينَ الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ وَلِنَبِيِّكَ بِالرِّسَالَةِ وَمَاتُوا عَلَى ذٰلِكَاَللّٰهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِوَارْحَمْنَا اَللّٰهُمَّ إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ تَحْتَ الْجَنَادِلِ وَالتُّرَابِ وَحْدَنَا بِرَحْمَتِكَ يَاأَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-ghfir li-jamiʿi mawtā-l-muslimina-llazina shahidū laka bi-l-wahdāniya, wa li-nabiyyika bi-r-risāla, wa mātū ʿalā zālik. Allāhumma-ghfir lahum wa-rhamhum, wa ʿāfihim wa-ʿfu ʿanhum, wa akrim nuzulahum, wa wassiʿ mudkhalahum. Wa-ghsilhum bi-l-māi wa-s-salji wa-l-barad, wa naqqihim mina-z-zunubi wa-l-khatāyo kamā yunaqqā-s-sawbu-l-abyaazu mina-d-danas. Wa-rhamnā Allāhumma izā sirnā ilā mā sārū ilayhi, tahta-l-janādili wa-t-turābi wahdanā, bi-rahmatika yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, forgive all the Muslims who have passed away, who bore witness to Your oneness, believed in the prophethood of Your Prophet and left this world in that state. O Allah, forgive them, have mercy on them, grant them well-being and pardon them. Make their dwelling honourable and their graves spacious. Wash them with water, snow and hail, and cleanse them of sins as a white garment is cleansed of dirt. And have mercy on us too, O Allah, when we reach where they have reached, alone beneath the stones and the earth of the grave, by Your mercy, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا،اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا،اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّاوَاعْفُ عَنْ وَالِدَيْنَا، وَوُلَاةِ أَمْرِنَا، وَعُلَمَائِنَا، وَمَنْ لَهُ حَقٌّ عَلَيْنَا، وَأَزْوَاجِنَا، وَذُرِّيَّاتِنَا، وَأَقَارِبِنَا، وَذَوِي رَحِمِنَا، وَمَنْ أَوْصَانَا وَاسْتَوْصَانَا، وَمَنْ أَحَبَّنَا فِيكَ، وَمَنْ أَحْبَبْنَاهُ فِيكَ ۞",
+          "transliteration": "Allāhumma innaka ʿafuwwun tuhibbu-l-ʿafwa fa-ʿfu ʿannā. Allāhumma innaka ʿafuwwun tuhibbu-l-ʿafwa fa-ʿfu ʿannā. Allāhumma innaka ʿafuwwun tuhibbu-l-ʿafwa fa-ʿfu ʿannā. Wa-ʿfu ʿan wālidinā, wa wulāti amrinā, wa ʿulamāinā, wa man lahu haqqun ʿalaynā, wa azwājinā, wa zurriyyotinā, wa aqāribinā, wa zawiy rahiminā, wa man awsānā wa-stawsānā, wa man ahabbanā fika, wa man ahbabnahu fik. ۞",
+          "translation": "O Allah, You are the Pardoner and You love to pardon, so pardon us. O Allah, You are the Pardoner and You love to pardon, so pardon us, our parents, our leaders, our scholars, those who have rights over us, our spouses, our children, our relatives, our kin, those who have asked us to pray for them, and those who love us and whom we love for Your sake. ۞"
+        },
+        {
+          "arabic": "يَا حَيُّ يَا قَيُّومُ، يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ نَسْتَغِيثُ، فَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ، وَأَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Yo Hayyu, yo Qayyum! Yo Hayyu, yo Qayyum! Bi-rahmatika nastaghisu, fa-lā takilnā ilā anfusinā tarfata ʿaynin, wa aslih lanā shaʿnanā kullahu, wa aslih lanā shaʿnanā kullahu, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Ever-Living, O Sustainer of all! In Your mercy we seek help: do not leave us to ourselves even for the blink of an eye, set right all our affairs, set right all our affairs, O Possessor of Majesty and Honour. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ مَا قَسَمْتَ فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ مِنْ خَيْرٍ وَعَافِيَةٍ وَصِحَّةٍ وَسَلَامَةٍ وَسَعَةِ رِزْقٍ، فَاجْعَلْ لَنَا مِنْهُ أَوْفَرَ الْحَظِّ وَالنَّصِيبِ، فَاجْعَلْ لَنَا مِنْهُ أَوْفَرَ الْحَظِّ وَالنَّصِيبِ، فَاجْعَلْ لَنَا مِنْهُ أَوْفَرَ الْحَظِّ وَالنَّصِيبِ وَمَا أُنْزِلَ فِيهَا مِنْ شَرٍّ وَبَلَاءٍ وَفِتَنٍ فَاصْرِفْهُ عَنَّا وَعَنِ الْمُسْلِمِينَ۞",
+          "transliteration": "Allāhumma mā qasamta fī hazihi-l-laylati-sh-sharifati min khayrin wa ʿāfiyatin wa sihhatin wa salāmatin wa saʿati rizqin, fa-jʿal lanā minhu awfara-l-hazzi wa-n-nasib. Fa-jʿal lanā minhu awfara-l-hazzi wa-n-nasib. Fa-jʿal lanā minhu awfara-l-hazzi wa-n-nasib. Wa mā unzila fīhā min sharrin wa balāin wa fitna, fa-sarrifhu ʿannā wa ʿani-l-muslimin. ۞",
+          "translation": "O Allah, of all the good, well-being, health, safety and abundant provision that You have apportioned on this noble night, make our share the greatest, make our share the greatest, make our share the greatest; and of all the evil, affliction and trials that descend on this night, keep them away from us and from the Muslims. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّكَ تَتَفَضَّلُ عَلَى عِبَادِكَ فِي كُلِّ لَيْلَةٍ مِنْ شَهْرِ رَمَضَانَ بِعِتْقِ رِقَابِهِمْ مِنَ النَّارِ، وَتَمُنُّ عَلَيْهِمْ فِي آخِرِ لَيْلَةٍ مِنْ رَمَضَانَ بِعِتْقِ رِقَابِهِمْ مِنَ النَّارِ اللَّهُمَّ اكْتُبْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ ،اللَّهُمَّ اكْتُبْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، اللَّهُمَّ اكْتُبْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ ۞",
+          "transliteration": "Allāhumma innaka tatafazzalu ʿalā ʿibādika fī kulli laylatin min shahri Ramazāna bi-ʿitqi riqābihim mina-n-nār, wa tamunnu ʿalayhim fī ākhiri laylatin min Ramazāna bi-ʿitqi riqābihim mina-n-nār. Allāhumma-ktubnā min ʿutaqāika mina-n-nār. Allāhumma-ktubnā min ʿutaqāika mina-n-nār. Allāhumma-ktubnā min ʿutaqāika mina-n-nār. ۞",
+          "translation": "O Allah! Every night of the month of Ramadan You show Your servants grace and kindness and free them from the Fire, and on the last night of Ramadan You bestow on them a special favour and free many servants from the Fire. O Allah, write our names too among those freed from the Fire! O Allah, make us among those freed from the Fire! O Allah, make us among those freed from the Fire! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَعْتِقْ رِقَابَنَا وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَوُلَاتِنَا وَعُلَمَائِنَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا وَأَقَارِبِنَا وَمَنْ لَهُ حَقٌّ عَلَيْنَا، أَعْتِقْنَا جَمِيعًا مِنَ النَّارِ بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ ۞",
+          "transliteration": "Allāhumma aʿtiq riqābanā wa riqāba ābāinā, wa ummahātinā, wa wulātinā, wa ʿulamāinā, wa azwājinā, wa zurriyyotinā, wa aqāribinā, wa man lahu haqqun ʿalaynā. Aʿtiqnā jamiʿan mina-n-nār, bi-rahmatika yo ʿazizu yo Ghaffār. ۞",
+          "translation": "O Allah, free from the Fire us, our fathers, our mothers, our leaders, our scholars, our spouses, our children, our relatives and all who have rights over us, all of us together, by Your mercy, O Strong One, O Forgiver of sins. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْ خَتْمَتَنَا هَذِهِ خَتْمَةً مُبَارَكَةً مَقْبُولَةً عَلَى مَنْ قَرَأَهَا وَحَضَرَهَا وَسَمِعَهَا وَشَاهَدَهَا وَأَمَّنَ عَلَى دُعَائِهَا يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-jʿal khatmatanā hazihi khatmatan mubārakatan maqbulatan ʿalā man qaraahā, wa hazarahā, wa samiʿahā, wa shāhadahā, wa ammana ʿalā duʿāihā, yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, make this completion of ours a blessed and accepted completion for those who recite it, attend it, listen to it, follow it and say “Amin” to its supplication, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الْكُفْرَ وَالْكَافِرِينَ، وَدَمِّرْ أَعْدَاءَ الدِّينِ، وَاحْمِ حَوْزَةَ الدِّينِ، وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا سَخَاءً رَخَاءً وَسَائِرَ بِلَادِ الْمُسْلِمِينَ ۞",
+          "transliteration": "Allāhumma aʿizza-l-islāma wa-l-muslimin, wa azilla-l-kufra wa-l-kāfirin, wa dammir aʿdāa-d-din, wa-hmi hawzata-d-din. Wa-jʿal haza-l-balada āminan mutmainnan sakhāan rakhāan wa sāira bilādi-l-muslimin. ۞",
+          "translation": "O Allah, strengthen Islam and the Muslims, humble disbelief and the disbelievers, destroy the enemies of the religion, protect the domain of the religion, and make this country and all the lands of the Muslims safe, tranquil, flourishing and prosperous. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، اللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، اللَّهُمَّ آمِنَّا فِي دُورِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا، وَأَيِّدْ بِالْحَقِّ إِمَامَنَا وَوَلِيَّ أَمْرِنَا ۞",
+          "transliteration": "Allāhumma āminnā fī awtāninā. Allāhumma āminnā fī awtāninā. Allāhumma āminnā fī durinā. Wa aslih aimmatanā wa wulāta umurinā, wa ayyid bi-l-haqqi imāmanā wa waliyya amrinā. ۞",
+          "translation": "O Allah, make us and our country safe! O Allah, make us and our country safe! O Allah, make us and our homes safe, set right our leaders and those in authority over us, and support our imam and ruler with the truth. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ اغْفِرْ وَارْحَمْ لِمُؤَسِّسِ وَمُوَحِّدِ هَذِهِ الْبِلَادِ، اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَاجْزِهِ خَيْرَ الْجَزَاءِ كِفَاءَ مَا قَدَّمَ لِلْإِسْلَامِ وَالْمُسْلِمِينَ، وَاغْفِرْ لِأَوْلَادِهِ مِنْ بَعْدِهِ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma-ghfir wa-rham li-muassisi wa-muwahhidi hazihi-l-bilād. Allāhumma-ghfir lahu wa-rhamhu, wa ʿāfihī wa-ʿfu ʿanhu, wa-jzihī khayra-l-jazāi kifāa mā qaddama li-l-islāmi wa-l-muslimin. Wa-ghfir li-awlādihī min baʿdihī, yo Arhama-r-rāhimin. ۞",
+          "translation": "O Allah, have mercy on the founder and unifier of this country. O Allah, forgive him and have mercy on him, grant him well-being, pardon him and reward him with the best reward for what he did for Islam and the Muslims; and have mercy on his sons after him, O Most Merciful of the merciful. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ وَفِّقْ رِجَالَ أَمْنِنَا، اللَّهُمَّ وَفِّقْ رِجَالَ أَمْنِنَا وَاجْزِهِمْ خَيْرَ الْجَزَاءِ عَلَى مَا قَدَّمُوا مِنْ خِدْمَةِ أَمْنِ وَحِرَاسَةِ هَذِهِ الْبِلَادِ الْمُبَارَكَةِ وَثُغُورِهِمْ وَحُدُودِهِمْ يَا رَبَّ الْعَالَمِينَ ۞",
+          "transliteration": "Allāhumma waffiq rijāla amninā. Allāhumma waffiq rijāla amninā wa-jzihim khayra-l-jazāi ʿalā mā qaddamu min khidmati amni wa hirāsati hazihi-l-bilādi-l-mubāraka, wa sughurihā wa hududihā, yo Rabba-l-ʿālamin. ۞",
+          "translation": "O Allah, grant success to our soldiers and security forces. O Allah, give them the best reward for their service in safeguarding and guarding this blessed land, its frontiers and its borders, O Lord of the worlds! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ تَقَبَّلْ شُهَدَاءَهُمْ، اللَّهُمَّ تَقَبَّلْ شُهَدَاءَهُمْ وَاشْفِ مَرْضَاهُمْ وَعَافِ جَرْحَاهُمْ وَرُدَّهُمْ سَالِمِينَ غَانِمِينَ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ ۞",
+          "transliteration": "Allāhumma taqabbal shuhadāahum. Allāhumma taqabbal shuhadāahum, wa-shfi marzāhum, wa ʿāfi jarhāhum, wa ruddahum sālimina ghānimina, bi-rahmatika yo Arhama-r-rāhimin.۞",
+          "translation": "O Allah, accept their fallen as martyrs. O Allah, accept their martyrs, heal their sick and grant recovery to their wounded. Return them safe, sound and victorious, by Your mercy, O Most Merciful of the merciful! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ اصْرِفْ عَنَّا شَرَّ الْأَشْرَارِ وَكَيْدَ الْفُجَّارِ وَشَرَّ طَوَارِقِ اللَّيْلِ وَالنَّهَارِ، حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ عَلَى مَنْ بَغَى عَلَيْنَا وَعَلَى مَنْ أَرَادَ بِنَا سُوءًا أَوْ أَذًى أَوْ مَكْرُوهًا. اللَّهُمَّ رُدَّ عَنَّا كَيْدَ الْكَائِدِينَ وَعُدْوَانَ الْمُعْتَدِينَ وَحَسَدَ الْحَاسِدِينَ وَأَذِيَّةَ الشَّامِتِينَ وَتَغْرِيدَاتِ الْمُسِيئِينَ وَشَائِعَاتِ الْمُغْرِضِينَ يَا رَبَّ الْعَالَمِينَ ۞",
+          "transliteration": "Allāhumma-srif ʿannā sharra-l-ashrār, wa kayda-l-fujjār, wa sharra tawāriqi-l-layli wa-n-nahār. Hasbuna-llāhu wa niʿma-l-wakil ʿalā mam baghā ʿalaynā, wa ʿalā man arādā binā sūan, aw azan, aw makrūhan. Allāhumma-rudda ʿannā kayda-l-kāidin, wa ʿudwāna-l-muʿtadin, wa hasada-l-hāsidin, wa aziyyata-sh-shāmitin, wa taghridāti-l-musiin, wa shaāiʿati-l-mughrizin, yo Rabba-l-ʿālamin. ۞",
+          "translation": "O Allah, keep away from us the evil of the wicked, the plots of the sinners and the evil of the troubles of night and day. Allah is sufficient for us, and He is the best Protector against those who wrong us or intend evil, harm or trouble towards us. O Allah, ward off from us the plots of the schemers, the aggression of the aggressors, the envy of the envious, the gloating of the ill-wishers, the foul words of the slanderers and the malicious rumours of those who stir up strife, O Lord of the worlds! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ بِأَسْمَائِكَ الْحُسْنَى وَصِفَاتِكَ الْعُلَا أَنْ تُصْلِحَ شَبَابَ الْمُسْلِمِينَ عَامَّةً وَشَبَابَ هَذِهِ الْبِلَادِ خَاصَّةً، وَأَنْ تُوَفِّقَهُمْ لِمَا تُحِبُّ وَتَرْضَى. وَأَنْ تَرْزُقَهُمْ مَنْهَجَ الْوَسَطِ وَالِاعْتِدَالِ وَأَنْ تَحْفَظَهُمْ مِنَ الْغُلُوِّ وَالْجَفَاءِ، وَأَنْ تَرْزُقَهُمُ الْوَسَطِيَّةَ وَالِاعْتِدَالِ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ. وَأَنْ تَجْعَلَهُمْ لِبِلَادِهِمْ قُرَّةً وَلِأَوْطَانِهِمْ مَسَرَّةً يَسْعَوْنَ فِي إِعْمَارِهَا وَتَنْمِيَتِهَا يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma innā nasʿaluka bi-asmāika-l-husnā wa sifātika-l-ʿulā an tusliha shabāba-l-muslimina ʿāmmatan, wa shabāba hazihi-l-bilādi khāssatan. Wa an tuwaffiqahum limā tuhibbu wa tarzā, wa an tarzuqahum manhaja-l-wasati wa-l-iʿtidāl. Wa an tahfazahum mina-l-ghuluwwi wa-l-jafā, wa an tarzuqahumu-l-wasatiyata wa-l-iʿtidāl, yo Za-l-jalāli wa-l-ikrām. Wa an tajʿalahum li-bilādihim qurrata ʿaynin wa li-awtānihim masarratan, yasʿawna fī ʿimāratihā wa tanmiyatihā, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, we ask You by Your most beautiful names and Your highest attributes to guide the Muslim youth and the young people of this country to what You love and are pleased with. Lead them on the path of moderation and justice, protect them from injustice, violence and harshness, and keep them firm in moderation and justice, O King, O All-Powerful. Make them a delight to the eyes of their country and a joy to their homeland, striving for its prosperity. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ وَفِّقْ فَتَيَاتِ الْمُسْلِمِينَ وَنِسَاءَهُمْ وَاحْفَظْهُنَّ مِنْ كُلِّ عَدُوٍّ لِلْإِسْلَامِ وَالْمُسْلِمِينَ، اللَّهُمَّ جَمِّلْهُنَّ بِالْحَيَاءِ وَالْعَفَافِ وَالْحِجَابِ وَالِاحْتِشَامِ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma waffiq fatayoti-l-muslimina wa nisāahum, wa-hfazhunna min kulli ʿaduwwin li-l-islāmi wa-l-muslimin. Allāhumma jammilhunna bi-l-hayoi wa-l-ʿafāfi wa-l-hijābi wa-l-ihtishām, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, protect the daughters and women of the Muslims from the evil of the enemies of the religion, grant them modesty and chastity, and adorn them with covering and purity, O True King, O All-Powerful! ۞"
+        },
+        {
+          "arabic": "إِلَهَنَا، إِلَهَنَا، إِلَهَنَا، يَا مَنْ لَا يُهْزَمُ جُنْدُكَ وَلَا يُخْلَفُ وَعْدُكَ، يَا مُنْزِلَ الْكِتَابِ يَا مُجْرِيَ السَّحَابِ يَا هَازِمَ الْأَحْزَابِ اهْزِمْ أَعْدَاءَ الْإِسْلَامِ وَالْمُسْلِمِينَ ۞",
+          "transliteration": "Ilāhanā, Ilāhanā, Ilāhanā! Yo man lā yuhzamu junduka wa lā yukhlafu waʿduka, yo Munzila-l-kitāb, yo Mujriya-s-sahāb, yo Hāzima-l-ahzāb, ihzimi aʿdāa-l-islāmi wa-l-muslimin. ۞",
+          "translation": "O Allah, our Lord! You are the One whose might none can overcome and whose promise is ever true. O Revealer of the Qur’an, O Mover of the clouds, O Defeater of the enemy hosts! Defeat the enemies of Islam and the Muslims and grant us victory over them. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُسْلِمِينَ فِي كُلِّ مَكَانٍ اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ فِي فِلَسْطِينَ اللَّهُمَّ إِنَّا نَشْكُو إِلَيْكَ ضَعْفَ قُوَّتِهِمْ، وَقِلَّةَ حِيلَتِهِمْ اللَّهُمَّ إِنَّهُمْ ضُعَفَاءُ فَقَوِّهِمْ اللَّهُمَّ إِنَّهُمْ حُفَاةٌ فَاحْمِلْهُمْ، وَجِيَاعٌ فَأَطْعِمْهُمْ، وَعُرَاةٌ فَاكْسُهُمْ اللَّهُمَّ ارْحَمْ ضَعْفَهُمْ، وَاجْبُرْ كَسْرَهُمْ اللَّهُمَّ ارْحَمْ ضَعْفَهُمْ، وَاجْبُرْ كَسْرَهُمْ اللَّهُمَّ عَلَيْكَ بِعَدُوِّهِمْ وَعَدُوِّهِمْ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma anji-l-mustazʿafina mina-l-muslimina fī kulli makān. Allāhumma anji-l-mustazʿafina fī Filastin. Allāhumma innā nashkū ilayka zuʿfa quwwatihim wa qillata hilatihim. Allāhumma innahum zuʿafāu fa-qawwihim. Allāhumma innahum hufātun fa-hmilhum, wa jiyoʿun fa-atʿimhum, wa ʿurātun fa-ksuhum. Allāhumma-rham zuʿfahum wa-jbur kasrahum. Allāhumma-rham zuʿfahum wa-jbur kasrahum. Allāhumma ʿalayka bi-ʿaduwwika wa ʿaduwwihim, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, rescue the weak and helpless Muslims in every corner of the world. Our Lord, deliver our Palestinian brothers and sisters from oppression. To You alone we complain of their weakness and helplessness. O Allah, give them strength, clothe their naked, feed their hungry, have mercy on their distress and fulfil their needs. O Mighty King, deal Yourself with their enemies! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّ أَعْدَاءَ الْإِسْلَامِ قَدْ طَغَوْا وَبَغَوْا وَأَسْرَفُوا فِي الطُّغْيَانِ اللَّهُمَّ عَلَيْكَ بِهِمْ فَإِنَّهُمْ لَا يُعْجِزُونَكَ نَدْرَأُ بِكَ اللَّهُمَّ فِي نُحُورِهِمْ، وَنَعُوذُ بِكَ اللَّهُمَّ مِنْ شُرُورِهِمْ، يَا قَوِيُّ يَا عَزِيزُ ۞",
+          "transliteration": "Allāhumma inna aʿdāa-l-islāmi qad taghaw wa baghaw wa asrafū fi-t-tughyon. Allāhumma ʿalayka bihim fa-innahum lā yuʿjizun. Allāhumma nadraʿu bika fī nuhūrihim wa naʿūzu bika min shururihim, yo Qawiyyu yo ʿaziz. ۞",
+          "translation": "O Allah, the enemies of Islam have tortured people, burned homes and gone beyond all bounds in injustice. O Allah, deal with them Yourself, for none can escape Your power and none can render You helpless. O Strong, Invincible One, from their evil we seek refuge in You alone! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ وَفِّقِ الْقَائِمِينَ عَلَى وَسَائِلِ الْإِعْلَامِ وَمَنَاهِجِ التَّعْلِيمِ فِي كُلِّ مَكَانٍ لِتَكُونَ أَدَوَاتِ خَيْرٍ وَتَوْجِيهٍ وَإِحْسَانٍ، يَا حَيُّ يَا قَيُّومُ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma waffiqi-l-qāimina ʿalā wasāili-l-iʿlāmi wa manāhiji-t-taʿlimi fī kulli makān, litakuna adawāti khayrin wa tawjihin wa ihsān, yo Hayyu yo Qayyum, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, grant success to those who work in the internet, television, the press and education, and help them always to be a means of good, guidance and righteous deeds, O Ever-Living, O Sustainer of all, O Possessor of Majesty and Honour! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ انْشُرْ قِيَمَ الْحَقِّ وَالْخَيْرِ وَالْعَدْلِ وَالسَّلَامِ وَالِاعْتِدَالِ بَيْنَ بَنِي الْأَنَامِ، يَا حَيُّ يَا قَيُّومُ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma inshur qiyama-l-haq wa-l-khayr wa-l-adl wa-s-salam wa-l-ʿitidāl bayna bani-l-anām, yo Hayyu yo Qayyum, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, spread among all people truth, goodness, justice, peace and moderation, O Ever-Living, O Sustainer of all, O Possessor of Majesty and Honour! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ وَنَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعِبَادُكَ الصَّالِحُونَ وَنَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ نَبِيُّكَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعِبَادُكَ الصَّالِحُونَ وَأَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لَنَا خَيْرًا، وَعَاقِبَتَهُ رُشْدًا ۞",
+          "transliteration": "Allāhumma innā nasʿaluka mina-l-khayri kullihī, ʿājilihī wa ājilihī, mā ʿalimnā minhu wa mā lam naʿlam. Wa naʿūzu bika mina-sh-sharri kullihī, ʿājilihī wa ājilihī, mā ʿalimnā minhu wa mā lam naʿlam. Wa nasʿaluka mina-l-khayri mā saʿalaka minhu Nabiyyuka sallallāhu alayhi wa sallam wa ʿibāduka-s-sālihun. Wa naʿūzu bika min sharri ma-staʿāzaka minhu Nabiyyuka sallallāhu alayhi wa sallam wa ʿibāduka-s-sālihun. Wa an tajʿala kulla qazāin qazaytahu lanā khayran wa ʿāqibatahu rushdā. ۞",
+          "translation": "O Allah, we ask You for all good, what comes now and what comes later, what we know of it and what we do not know. O Allah, we seek refuge in You from all evil, of today and of what is yet to come, what we know of it and what we do not know. O Allah, we ask You for the good that Your Prophet ﷺ and Your righteous servants asked You for, and we seek refuge in You from the evil from which Your Prophet ﷺ and Your righteous servants sought refuge. O Allah, make every decree You have written for us good in its outcome and a means of guidance. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا هَذَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ مُتَقَبَّلٍ مَبْرُورٍ، وَتِجَارَةٍ لَنْ تَبُورَ اللَّهُمَّ اخْتِمْ لَنَا شَهْرَ رَمَضَانَ بِرِضْوَانِكَ وَالْعِتْقِ مِنْ نِيرَانِكَ وَأَعِدْ عَلَيْنَا رَمَضَانَ أَعْوَامًا عَدِيدَةً، وَأَزْمِنَةً مَدِيدَةً، وَنَحْنُ فِي خَيْرٍ وَصِحَّةٍ وَحَيَاةٍ سَعِيدَةٍ وَعِيشَةٍ رَغِيدَةٍ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma lā tufarriq jamʿanā hazā illā bi-zanbin maghfur, wa saʿyin mashkur, wa ʿamalin mutaqabbalin mabrur, wa tijāratin lan tabur. Allāhumma-khtim lanā shahra Ramazāna bi-rizwānika wa-l-ʿitqi min nirānik, wa aʿid ʿalaynā Ramazāna aʿwāman ʿadidatan wa azminan madidatan, wa nahnu fī khayrin wa sihhatin wa hayotin saʿidatin wa ʿiyshatin raghida, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, let us end this month with our sins forgiven, our efforts accepted and our deeds approved. Grant us a “trade” of good deeds whose reward is lasting and which never suffers loss. O Allah, conclude the month of Ramadan for us with Your pleasure and freedom from the Fire. Let us reach Ramadan again for many years and long ages to come, and keep us always in goodness and well-being, happiness and abundant provision, O Possessor of Majesty and Honour! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ وَفِّقْ هَذِهِ الْبِلَادَ وَقِيَادَتَهَا، وَاحْفَظْ عَلَيْنَا عَقِيدَتَنَا وَتَوْحِيدَنَا وَتَلَاحُمَنَا وَتَرَابُطَنَا وَاجْتِمَاعَنَا عَلَى التَّوْحِيدِ وَالْكِتَابِ وَالسُّنَّةِ وَعَلَى الْإِمَامَةِ وَالْجَمَاعَةِ وَاحْفَظْنَا مِنَ الْأَحْزَابِ الضَّالَّةِ وَالْأَفْكَارِ الْمُنْحَرِفَةِ، يَا حَيُّ يَا قَيُّومُ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma waffiq hazihi-l-bilāda wa qiyodatahā, wa-hfaz ʿalaynā ʿaqidatanā wa tawhidanā wa talahumanā wa tarābutanā wa-jtimāʿanā ʿala-t-tawhidi wa-l-kitābi wa-s-sunnati wa ʿala-l-imāmati wa-l-jamāʿah. Wa-hfaznā mina-l-ahzābi-z-zāllati wa-l-afkāri-l-munharifat, yo Hayyu yo Qayyum, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, grant success to this country and its leaders and protect them. Preserve our creed, our belief in Your oneness, our unity and our harmony, and protect us from misguided factions and false doctrines, O Ever-Living, O Sustainer of all, O Possessor of Majesty and Honour! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ تَجَاوَزْ عَنَّا مَا كَانَ مِنْ خَطَأٍ أَوْ تَقْصِيرٍ أَوْ نِسْيَانٍ وَلَا تَجْعَلْ هَذَا الْمُقَامَ آخِرَ الْمُقَامِ فِي هَذَا الْبَيْتِ الْمُبَارَكِ، وَفِي هَذَا الْمَكَانِ الْمُبَارَكِ، وَفِي هَذَا الشَّهْرِ الْمُبَارَكِ، فِي الْبَلَدِ الْحَرَامِ، فِي الْبَيْتِ الْحَرَامِ اجْمَعْنَا جَمِيعًا فِي الْمَسْجِدِ الْأَقْصَى فَاتِحِينَ مُنْتَصِرِينَ، يَا حَيُّ يَا قَيُّومُ اللَّهُمَّ اجْعَلْهُ شَامِخًا عَزِيزًا إِلَى يَوْمِ الدِّينِ ۞",
+          "transliteration": "Allāhumma tajāwaz ʿannā mā kāna min khatāin aw taqsirin aw nisyon. Wa lā tajʿal hazā-l-muqāma ākhira-l-ʿahdi binā bihāzā-l-bayti-l-mubārak, wa fī hazā-l-makāni-l-mubārak, wa fī hazā-sh-shahri-l-mubārak, fi-l-baladi-l-harām wa-l-bayti-l-harām. Wa-jmaʿnā jamiʿan fi-l-masjidi-l-aqsā fātihina muntasirin, yo Hayyu yo Qayyum. Allāhumma-jʿalhu shāmikhan ʿazizan ilā yawmi-d-din.۞",
+          "translation": "O Allah, forgive us every mistake, shortcoming and forgetfulness. Do not make this stay of ours at the blessed House, in this blessed place and in this blessed month our last. Gather us at the Maqam in the Sacred Mosque, at the Sacred House and in Al-Aqsa Mosque, and grant victory. O Ever-Living, O Sustainer of all, keep it high and honoured until the Day of Resurrection. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ كَمَا جَمَعْتَنَا فِي هَذَا الْمَكَانِ الْمُبَارَكِ، فَاجْمَعْنَا فِي جَنَّاتِكَ جَنَّاتِ النَّعِيمِ إِخْوَانًا عَلَى سُرُرٍ مُتَقَابِلِينَ، يَا أَرْحَمَ الرَّاحِمِينَ وَيَا أَكْرَمَ الْأَكْرَمِينَ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ۞",
+          "transliteration": "Allāhumma kamā jamaʿtanā fī hazā-l-makāni-l-mubārak, fa-jmaʿnā fī jannatika jannati-n-naʿim, ikhwānan ʿalā sururin mutaqābilin, yo Arhama-r-rāhimin wa yo Akrama-l-akramin. Rabbanā ātinā fi-d-dunyo hasanatan wa fi-l-ākhirati hasanatan wa qinā ʿazāba-n-nār. ۞",
+          "translation": "O Allah, just as You have gathered us in this blessed place, gather us in Paradise as brothers on thrones facing one another, O Most Merciful! Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire. ۞"
+        },
+        {
+          "arabic": "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا، أَنْتَ مَوْلَانَا، أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ اللَّهُمَّ إِنَّا نَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَبِكَ مِنْكَ، لَا نُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ ۞",
+          "transliteration": "Rabbanā lā tuākhizna in nasiinā aw akhtāʿnā. Rabbanā wa lā tahmil ʿalaynā isran kamā hamaltahu ʿala-l-lazina min qablinā. Rabbanā wa lā tuhammilnā mā lā tāqata lanā bihī. Wa-ʿfu ʿannā wa-ghfir lanā wa-rhamnā. Anta Mawlānā, Anta Mawlānā, Anta Mawlānā, fa-nsurnā ʿala-l-qawmi-l-kāfirin. Allāhumma innā naʿūzu bi-rizāka min sakhatika, wa bi-muʿāfātika min ʿuqubatika, wa bika minka, lā nuhsī sanāan ʿalayka, Anta kamā asnayta ʿalā nafsika. ۞",
+          "translation": "Our Lord, do not take us to task if we forget or make a mistake. Our Lord, do not lay upon us a burden like the one You laid upon those before us. Our Lord, do not burden us with what we cannot bear. Pardon us, forgive us and have mercy on us. You are our Protector, so grant us victory over the disbelievers. O Allah, we seek refuge in Your pleasure from Your anger and in Your forgiveness from Your punishment; we seek refuge in You alone. We praise You as You have praised Yourself. ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّكَ قُلْتَ وَقَوْلُكَ الْحَقُّ: ﴿ادْعُونِي أَسْتَجِبْ لَكُمْ﴾ اللَّهُمَّ هَذَا الدُّعَاءُ، اللَّهُمَّ هَذَا الدُّعَاءُ، وَمِنْكَ الْإِجَابَةُ اللَّهُمَّ اسْتَجِبْ جَمِيعَ دَعَوَاتِنَا، اللَّهُمَّ اسْتَجِبْ جَمِيعَ دَعَوَاتِنَا وَأَعْطِ كُلًّا مِنَّا سُؤْلَهُ، وَحَقِّقْ لَهُ مُنَاهُ وَمُرَادَهُ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ ۞",
+          "transliteration": "Allāhumma innaka qulta wa qawluka-l-haqq: “Udʿūnī astajib lakum”. Allāhumma hazā-d-duʿā, Allāhumma hazā-d-duʿā, wa minka-l-ijābah. Allāhumma-stajib jamiʿa daʿawātinā, Allāhumma-stajib jamiʿa daʿawātinā, wa aʿti kullan minnā suʿlahu wa haqqiq lahu munāhu wa murādahu, yo Za-l-jalāli wa-l-ikrām. ۞",
+          "translation": "O Allah, You have said, and Your word is true: “Call upon Me; I will answer you.” O Allah, answer this supplication, accept all our prayers, and grant each of us what we ask for and hope for, O Possessor of Majesty and Honour! ۞"
+        },
+        {
+          "arabic": "وَلَا تَرُدَّنَا خَائِبِينَ، وَلَا تَرُدَّنَا خَائِبِينَ، وَلَا تَرُدَّنَا خَائِبِينَ وَلَا عَنْ بَابِكَ مَطْرُودِينَ، وَلَا مِنْ رَحْمَتِكَ مَحْرُومِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ  ۞",
+          "transliteration": "Wa lā tarutdanā khāibin, wa lā tarutdanā khāibin, wa lā tarutdanā khāibin, wa lā ʿan bābika matrudin, wa lā min rahmatika mahrumin, bi-rahmatika yo Arhama-r-rāhimin.۞",
+          "translation": "O Allah, do not let us return disappointed, do not turn us away from Your door and do not keep us far from Your mercy, by Your mercy, O Most Merciful! ۞"
+        },
+        {
+          "arabic": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ وَاغْفِرْ لَنَا وَلِوَالِدِينَا وَوَالِدِيهِمْ وَجَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ إِنَّكَ سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۞",
+          "transliteration": "Rabbanā taqabbal minnā, innaka Anta-s-samiʿu-l-ʿalim. Wa tub ʿalaynā, innaka Anta-t-tawwābu-r-rahim. Wa-ghfir lanā wa li-wālidinā wa wālidihinā wa jamiʿi-l-muslimina wa-l-muslimāt, al-ahyoi minhum wa-l-amwāt. Innaka samiʿun qaribun mujibu-d-daʿawāt. Subhāna Rabbika Rabbi-l-ʿizzati ʿammā yasifūn. Wa salāmun ʿala-l-mursalin. Wa-l-hamdu lillāhi Rabbi-l-ʿālamin. ۞",
+          "translation": "Our Lord, accept our supplication and our worship, for You are the All-Hearing, the All-Knowing; You are the Accepter of Repentance, the Most Merciful. Forgive and have mercy on me, my parents and all the Muslims, the living and the dead. Exalted is our Lord, the Lord of might, above what they describe! Peace be upon the messengers, and all praise belongs to Allah, Lord of the worlds! ۞"
+        },
+        {
+          "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ مَا ذَكَرَهُ الذَّاكِرُونَ الْأَبْرَارُ وَصَلِّ عَلَى مُحَمَّدٍ مَا تَعَاقَبَ اللَّيْلُ وَالنَّهَارُ وَصَلِّ عَلَى مُحَمَّدٍ وَعَلَى الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالتَّابِعِينَ وَمَنْ تَبِعَهُمْ بِإِحْسَانٍ إِلَى يَوْمِ الْقَرَارِ سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، نَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ وَنُصَلِّي وَنُسَلِّمُ عَلَى خَاتَمِ أَنْبِيَائِكَ وَأَشْرَفِ رُسُلِكَ، وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۞",
+          "transliteration": "Allāhumma salli ʿalā Muhammadin mā zakarahu-z-zākiruna-l-abrār, wa salli ʿalā Muhammadin mā taʿāqaba-l-laylu wa-n-nahār, wa salli ʿalā Muhammadin wa ʿala-l-muhājirina wa-l-ansār, wa-t-tābiʿina wa man tabiʿahum bi-ihsānin ilā yawmi-l-qarār. Subhānaka-l-lāhumma wa bi-hamdik, nashhadu an lā ilāha illā Anta, nastaghfiruka wa natubu ilayk. Wa nusallī wa nusallimu ʿalā khātami anbiyoika wa ashrafi rusulika wa ʿalā ālihī wa sahbihī ajmaʿin. Wa-l-hamdu lillāhi Rabbi-l-ʿālamin. ۞",
+          "translation": "O Allah, send blessings upon Muhammad ﷺ as often as the righteous and the sincere remember him, and upon the Emigrants, the Helpers, the Successors and all who follow them in goodness until the Day of Resurrection. Glory be to You, O Allah! We bear witness that there is no god but You; we seek Your forgiveness and turn to You in repentance. Blessings and peace upon the last and best of the prophets, and all praise belongs to Allah, Lord of the worlds! ۞"
+        }
+      ]
+    }
+  ]
+}

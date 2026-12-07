@@ -1,0 +1,346 @@
+{
+  "id": "sakina-dua-from-sunnah-en",
+  "name": "Duas from the Sunnah with Translation and Transliteration — English",
+  "description": "Supplications of the Prophet ﷺ from the Sunnah: Arabic text, transliteration and English translation.",
+  "section": "duas_sunnah",
+  "language": "en",
+  "version": "1.0.0",
+  "translator": "SAKINA DevGroup",
+  "translated_from": "tg",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "mirror": "https://huggingface.co/datasets/SakinaDevGroup/dua-azkar-translation-transliteration",
+  "count": 55,
+  "items": [
+    {
+      "id": 1,
+      "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ.",
+      "transliteration": "Allāhumma anta rabbi lā ilāha illā anta, khalaqtani wa anā ʿabduka, wa anā ʿalā ʿahdika wa waʿdika ma-stataʿtu, aʿuzu bika min sharri mā sanaʿtu, abu-u laka biniʿmatika ʿalayya,  wa abu-u bizanbi faghfir li fainnahu lā yaghfiru-z-zunuba illā ant.",
+      "translation": "O Allah, You are my Lord; there is no god worthy of worship but You. You created me and I am Your servant, and I keep Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me, and I acknowledge my sin, so forgive me, for none forgives sins but You."
+    },
+    {
+      "id": 2,
+      "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+      "transliteration": "Allāhumma inni zalamtu nafsi zulman kasiran, wa lā yaghfiru-z-zunuba illā Anta, faghfir li maghfiratan min ʿindika warhamni innaka anta-l-Ghafuru-r-Rahim",
+      "translation": "O Allah, I have greatly wronged myself, and none forgives sins but You. So grant me forgiveness from You and have mercy on me; You are the Forgiving, the Most Merciful."
+    },
+    {
+      "id": 3,
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي وَإِسْرَافِي فِي أَمْرِي وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي وَخَطَئِي وَعَمْدِي وَكُلُّ ذَلِكَ عِنْدِي اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "transliteration": "Allāhumma-ghfir lī khatiatī wa jahlī wa isrāfī fī amrī wa mā anta aʿlamu bihī minnī. Allāhumma-ghfir lī jiddī wa hazlī wa khata-ī wa amdī wa kullu zālika ʿindī. Allāhumma-ghfir lī mā qaddamtu wa mā akhkhartu wa mā asrartu wa mā aʿlantu wa mā anta aʿlamu bihī minnī. Anta-l-Muqaddimu wa Anta-l-Muakhkhiru wa Anta ʿalā kulli shay-in qadir",
+      "translation": "O Allah, forgive me my faults, my ignorance, my excess in my affairs, and what You know better than I do. O Allah, forgive me my slips, and what I did in earnest and in jest, by mistake and on purpose, for all of that is in me. O Allah, forgive me what I did before and what I will do after, what I concealed and what I revealed, and what You know better than I do. You are the One who brings forward and the One who holds back, and You have power over all things."
+    },
+    {
+      "id": 4,
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ وَجِلَّهُ وَأَوَّلَهُ وَآخِرَهُ وَعَلَانِيَتَهُ وَسِرَّهُ.",
+      "transliteration": "Allāhumma-ghfir li zanbi kullahu, diqqahu wa jillahu, wa awwalahu wa ākhirahu wa ʿalāniyatahu wa sirrah.",
+      "translation": "O Allah, forgive me all my sins, the small and the great, the first and the last, the open and the secret."
+    },
+    {
+      "id": 5,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ.",
+      "transliteration": "Allāhumma inni aʿuzu bika mina-l-hammi wa-l-hazani wa-l-ʿajzi wa-l-kasali wa-l-jubni wa-l-bukhli wa zalaʿi-d-dayni wa ghalabati-r-rijāl.",
+      "translation": "O Allah, I seek refuge in You from worry and grief, from helplessness and laziness, from cowardice and miserliness, from the burden of debt and from being overpowered by men."
+    },
+    {
+      "id": 6,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ وَأَعُوذُ بِكَ مِنَ الْجُبْنِ وَأَعُوذُ بِكَ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ.",
+      "transliteration": "Allāhumma inni aʿuzu bika mina-l-bukhli, wa aʿuzu bika mina-l-jubni, wa aʿuzu bika an uradda ilā arzali-l- ʿumuri, wa aʿuzu bika min fitnati-d-dunya, wa aʿuzu bika min ʿazābi-l-qabr",
+      "translation": "O Allah, I seek refuge in You from miserliness, I seek refuge in You from cowardice, I seek refuge in You from being returned to the most decrepit old age, and I seek refuge in You from the trials of this world and the punishment of the grave."
+    },
+    {
+      "id": 7,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ وَالْهَرَمِ وَالْمَأْثَمِ وَالْمَغْرَمِ وَمِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ وَمِنْ شَرِّ فِتْنَةِ الْغِنَى وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْفَقْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ اللَّهُمَّ اغْسِلْ عَنِّي خَطَايَايَ بِمَاءِ الثَّلْجِ وَالْبَرَدِ وَنَقِّ قَلْبِي مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ وَبَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ.",
+      "transliteration": "Allāhumma inni aʿuzu bika mina-l-kasali wa-l-harami wa-l-maʿsami wa-l-maghrami, wa min fitnati-l-qabri wa ʿazābi-l-qabri, wa min fitnati-n-nāri wa ʿazābi-n-nāri, wa min sharri fitnati-l-ghinā, wa aʿuzu bika min fitnati-l-faqri, wa aʿuzu bika min fitnati-l-masihi-d-dajjāl. Allāhumma-ghsil ʿanni khatāyoya bimāi-s-salji wa-l-baradi, wa naqqi qalbi minal khatāyo kamā naqqayta-s-sawba-l-abyaza mina-d-danasi, wa bāʿid bayni wa bayna khatāyoya kamā bāʿadta bayna-l-mashriqi wa-l-maghrib",
+      "translation": "O Allah, I seek refuge in You from laziness, decrepitude, sin and debt; from the trial of the grave and the punishment of the grave; from the trial of the Fire and the punishment of the Fire; from the evil of the trial of wealth; I seek refuge in You from the trial of poverty, and I seek refuge in You from the trial of the False Messiah (the Dajjal). O Allah, wash away my sins with the water of snow and hail, cleanse my heart of sins as a white garment is cleansed of dirt, and put as great a distance between me and my sins as You have put between the East and the West."
+    },
+    {
+      "id": 8,
+      "arabic": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ فَالِقَ الْحَبِّ وَالنَّوَى وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
+      "transliteration": "Allāhumma Rabba-s-samāwāti wa Raba-l-arzi wa Rabba-l-ʿarshi-l-ʿazim. Rabbanā wa Rabba kulli shay-in, fāliqa-l-habbi wa-n-nawā wa munzila-t-tawrāti wa-l-injili wa-l-furqāni, aʿuzu bika min sharri kulli shay-in anta ākhizun(m) bināsiyatih. Allāhumma anta-l-Awwalu falaysa qablaka shay-un, wa anta-l-Ākhiru falaysa baʿdaka shay-un, wa anta-z-Zāhiru falaysa fawqaka shay-un, wa anta-l-Bātinu falaysa dunaka shay-un, iqzi ʿanna-d-dayna wa aghninā mina-l-faqr.",
+      "translation": "O Allah, Lord of the seven heavens and Lord of the Mighty Throne, our Lord and the Lord of all things, Splitter of the seed and the date-stone, Revealer of the Torah, the Gospel and the Qur’an! I seek refuge in You from the evil of everything whose forelock You hold. O Allah, You are the First, and there is nothing before You; You are the Last, and there is nothing after You; You are the Manifest, and there is nothing above You; You are the Hidden, and there is nothing closer than You. O Allah, settle our debts for us and free us from poverty."
+    },
+    {
+      "id": 9,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
+      "transliteration": "Allāhumma inni aʿuzu bika min sharri mā ʿamiltu wa min sharri mā lam aʿmal.",
+      "translation": "O Allah, I seek refuge in You from the evil of what I have done and from the evil of what I have not done."
+    },
+    {
+      "id": 10,
+      "arabic": "اللَّهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ.",
+      "transliteration": "Allāhumma aslih li dini-l-lazi huwa ʿismatu amri, wa aslih li dunyoya-l-lati fihā maʿāshi, wa aslih li ākhirati-l-lati fihā maʿādi wajʿali-l-hayota ziyodatan li fi kulli khayrin, wajʿali-l-mawta rāhatan li min kulli sharr.",
+      "translation": "O Allah, set right for me my religion, which is the safeguard of my affairs; set right for me my worldly life, in which is my livelihood; and set right for me my Hereafter, to which is my return. Make life for me an increase in every good, and make death for me a relief from every evil."
+    },
+    {
+      "id": 11,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.",
+      "transliteration": "Allāhumma inni asʿaluka-l-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.",
+      "translation": "O Allah, I ask You for guidance, piety, chastity and self-sufficiency."
+    },
+    {
+      "id": 12,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَالْهَرَمِ وَعَذَابِ الْقَبْرِ اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلَاهَا اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لاَ يَنْفَعُ وَمِنْ قَلْبٍ لاَ يَخْشَعُ وَمِنْ نَفْسٍ لاَ تَشْبَعُ وَمِنْ دَعْوَةٍ لاَ يُسْتَجَابُ لَهَا.",
+      "transliteration": "Allāhumma inni aʿuzu bika mina-l-ʿajzi wa-l-kasali, wa-l-jubni wa-l-bukhli, wa-l-harami wa ʿazābi-l-qabr. Allāhumma āti nafsi taqwāhā wa zakkihā anta khayru man zakkāhā, anta waliyyuhā wa mawlāhā. Allāhumma inni aʿuzu bika min ʿilmin lā yanfaʿu, wa min qalbin lā yakhshaʿu, wa min nafsin lā tashbaʿu, wa min daʿwatin lā yustajābu lahā.",
+      "translation": "O Allah, I seek refuge in You from helplessness, laziness, miserliness, decrepitude and the punishment of the grave. O Allah, grant my soul its piety and purify it, for You are the best of those who purify it; You are its Guardian and Master. O Allah, I seek refuge in You from knowledge that does not benefit, from a heart that is not humble, from a soul that is never satisfied and from a supplication that is not answered."
+    },
+    {
+      "id": 13,
+      "arabic": "اللَّهُمَّ لَكَ أَسْلَمْتُ وَبِكَ آمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ وَإِلَيْكَ أَنَبْتُ وَبِكَ خَاصَمْتُ اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لاَ إِلَهَ إِلاَّ أَنْتَ أَنْ تُضِلَّنِي أَنْتَ الْحَيُّ الَّذِي لاَ يَمُوتُ وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ.",
+      "transliteration": "Allāhumma laka aslamtu wa bika āmantu, wa ʿalayka tawakkaltu wa ilayka anabtu wa bika khāsamtu. Allāhumma inni aʿuzu bi-ʿizzatika lā ilāha illā anta an tuzillani. Anta-l-Hayyu-l-lazi lā yamutu wa-l-jinnu wa-l-insu yamutun.",
+      "translation": "O Allah, to You I have submitted, in You I believe, in You I put my trust, to You I turn, and for Your sake I dispute. O Allah, I seek refuge in Your might, there is no god but You, from You letting me go astray. You are the Ever-Living who does not die, while jinn and humans die."
+    },
+    {
+      "id": 14,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ.",
+      "transliteration": "Allāhumma inni aʿuzu bika min zawāli niʿmatika wa tahawwuli ʿāfiyatika wa fujāati niqmatika wa jamiʿi sakhatika.",
+      "translation": "O Allah, I seek refuge in You from the loss of Your blessing, the withdrawal of the well-being You have granted, the suddenness of Your punishment and all forms of Your displeasure."
+    },
+    {
+      "id": 15,
+      "arabic": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ.",
+      "transliteration": "Allāhumma musarrifa-l-qulub, sarrif qulubanā ʿalā tāʿatika.",
+      "translation": "O Allah, Turner of hearts, turn our hearts to Your obedience."
+    },
+    {
+      "id": 16,
+      "arabic": "اللَّهُمَّ رَبَّ جِبْرِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ.",
+      "transliteration": "Allāhumma rabba jibrila wa mikāila wa isrāfila, fātira-s-samāwāti wa-l arz, ʿālima-l-ghaybi wa-sh-shahādati, anta tahkumu bayna ʿibādika fimā kānu fihi yakhtalifun. ihdini limā-khtulifa fihi mina-l-haqqi bi-iznika, innaka tahdi man tashāu ilā sirātin(m) mustaqim.",
+      "translation": "O Allah, Lord of Jibril, Mika’il and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen! You judge between Your servants concerning what they used to differ over. Guide me, by Your permission, to the truth in what they differed over, for You guide whom You will to a straight path."
+    },
+    {
+      "id": 17,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَأَعُوذُ بِكَ مِنْكَ لاَ أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ.",
+      "transliteration": "Allāhumma inni aʿuzu birizāka min sakhatika wa bimuʿāfātika min ʿuqubatika wa aʿuzu bika minka, lā uhsi sanāan ʿalayka, anta kamā asnayta ʿalā nafsika.",
+      "translation": "O Allah, I seek refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and in You from You. I cannot count Your praises; You are as You have praised Yourself."
+    },
+    {
+      "id": 18,
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلاَءِ وَدَرَكِ الشَّقَاءِ وَسُوءِ الْقَضَاءِ وَشَمَاتَةِ الأَعْدَاءِ.",
+      "transliteration": "Allāhumma inni aʿuzu bika min jahdi-l-balāi wa daraki-sh-shaqāi wa sui-l-qazāi wa shamatāti-l-aʿdā.",
+      "translation": "O Allah, I seek refuge in You from the hardship of trials, from being overtaken by misery, from an evil decree and from the gloating of enemies."
+    },
+    {
+      "id": 19,
+      "arabic": "اللَّهُمَّ اجْعَلْ لِي فِي قَلْبِي نُورًا وَفِي لِسَانِي نُورًا وَفِي سَمْعِي نُورًا وَفِي بَصَرِي نُورًا وَمِنْ فَوْقِي نُورًا وَمِنْ تَحْتِي نُورًا وَعَنْ يَمِينِي نُورًا وَعَنْ شِمَالِي نُورًا وَمِنْ أَمَامِي نُورًا وَمِنْ خَلْفِي نُورًا وَاجْعَلْ فِي نَفْسِي نُورًا وَأَعْظِمْ لِي نُورًا.",
+      "transliteration": "Allāhumma-jʿal li fi qalbi nuran, wa fi lisāni nuran, wa fi samʿi nuran, wa fi basari nuran, wa min fawqi nuran, wa min tahti nuran, wa ʿan yamini nuran, wa ʿan shimāl nuran, wa min amāmi nuran, wa min khalfi nuran, wa-jʿal fi nafsi nuran, wa aʿzim li nuran.",
+      "translation": "O Allah, place light in my heart, light on my tongue, light in my hearing, light in my sight, light above me, light below me, light to my right, light to my left, light before me and light behind me; place light in my soul and make my light great."
+    },
+    {
+      "id": 20,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا.",
+      "transliteration": "Allāhumma inni asʿaluka minal khayri kullihi ʿājilihi wa ājilihi mā ʿalimtu minhu wa mā lam aʿlam, wa aʿuzu bika mina-sh-sharri kullihi ʿājilihi wa ājilihi mā ʿalimtu minhu wa mā lam aʿlam. Allāhumma inni asʿaluka min khayri mā saalaka ʿabduka wa nabiyyuka, wa aʿuzu bika min sharri mā ʿāza bihi ʿabduka wa nabiyyuka. Allāhumma inni asʿaluka-l-jannata wa mā qarraba ilayhā min qawlin aw ʿamalin, wa aʿuzu bika mina-n-nāri wa mā qarraba ilayhā min qawlin aw ʿamalin wa asʿaluka an tajʿala kulla qazāin qazaytahu lī khayrā.",
+      "translation": "O Allah, I ask You for all good, sooner and later, what I know of it and what I do not know; and I seek refuge in You from all evil, sooner and later, what I know of it and what I do not know. O Allah, I ask You for the good that Your servant and Prophet asked You for, and I seek refuge in You from the evil from which Your servant and Prophet sought refuge. O Allah, I ask You for Paradise and for every word and deed that brings me closer to it, and I seek refuge in You from the Fire and from every word and deed that brings me closer to it. And I ask You to make good every decree You have decreed for me."
+    },
+    {
+      "id": 21,
+      "arabic": "اللَّهُمَّ بِعِلْمِكَ الْغَيْبَ وَقُدْرَتِكَ عَلَى الْخَلْقِ أَحْيِنِي مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لِي وَتَوَفَّنِي إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لِي اللَّهُمَّ وَأَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ وَأَسْأَلُكَ الْقَصْدَ فِي الْغِنَى وَالْفَقْرِ وَأَسْأَلُكَ نَعِيمًا لاَ يَنْفَدُ وَأَسْأَلُكَ قُرَّةَ عَيْنٍ لاَ تَنْقَطِعُ وَأَسْأَلُكَ الرِّضَى بَعْدَ الْقَضَاءِ وَأَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ وَالشَّوْقَ إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلاَ فِتْنَةٍ مُضِلَّةٍ اللَّهُمَّ زَيِّنَّا بِزِينَةِ الْإِيمَانِ وَاجْعَلْنَا هُدَاةً مُهْتَدِينَ.",
+      "transliteration": "Allāhumma biʿilmika-l-ghayba wa qudratika ʿala-l-khalqi ahyinī mā ʿalimta-l-hayota khayran(l) lī wa tawaffani izā ʿalimta-l-wafāta khayran(l) lī. Allāhumma wa asʿaluka khashyataka fi-l-ghaybi wa-sh-shahādati, wa asʿaluka kalimata-l-haqqi fi-r-rizā wa-l-ghazabi, wa asʿaluka-l-qasda fi-l-ghinā wa-l-faqri, wa asʿaluka naʿiman lā yanfadu, wa asʿaluka qurrata ʿaynin(l) lā tanqatiʿu, wa asʿaluka-r-rizā baʿda-l-qazāi, wa asʿaluka barda-l-ʿayshi baʿdal-mawti, wa asʿaluka lazzata-n-nazari ilā wajhika wa-sh-shawqa ilā liqāika fi ghayri zarrāa muzirratin wa lā fitnatin muzillatin(h). Allāhumma zayyinnā bizinati-l-imāni wajʿalnā hudātan muhtadin.",
+      "translation": "O Allah, by Your knowledge of the unseen and Your power over creation, keep me alive as long as You know that life is good for me, and take my soul when You know that death is good for me. O Allah, I ask You for fear of You in private and in public, for a word of truth in contentment and in anger, and for moderation in wealth and in poverty. I ask You for bliss that never ends and for a delight of the eyes that never ceases. I ask You for contentment after what You decree and for a pleasant life after death. I ask You for the joy of beholding Your Face and for longing to meet You, without harmful affliction or misleading trial. O Allah, adorn us with the beauty of faith and make us guides who are rightly guided."
+    },
+    {
+      "id": 22,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.",
+      "transliteration": "Allāhumma inni asaluka-l-ʿafwa wa-l-ʿāfiyata fi-d-dunyo wa-l-ākhirati(h). Allāhumma inni asʿaluka-l-ʿafwa wa-l-ʿāfiyata fi dinī wa dunyoya wa ahlī wa mālī. Allāhummastur awrātī wa min rawʿātī, allāhummahfazni min bayni yadayya wa min khalfī wa ʿan yaminī wa ʿan shimālī wa min fawqī wa aʿuzu biʿazamatika an ughtāla min tahtī.",
+      "translation": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion and my worldly affairs, my family and my wealth. O Allah, cover my faults and turn my fears into safety. O Allah, protect me from before me and behind me, from my right and my left and from above me, and I seek refuge in Your greatness from being destroyed unexpectedly from beneath me."
+    },
+    {
+      "id": 23,
+      "arabic": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ وَأَنْ نَقْتَرِفَ سُوءًا عَلَى أَنْفُسِنَا أَوْ نَجُرَّهُ إِلَى مُسْلِمٍ.",
+      "transliteration": "Allāhumma ʿālimalghaybi wa-sh-shahādati, fātiras-samāwāti walarzi, rabba kulli shayīn wa malikahu, ashhadu allā ilāha illā anta aʿuzu bika min sharri nafsī wa min shari-sh-shaytāni wa shirkihi wa an aqtarifa alā nafsī sūʿan aw ajurahu ilā muslim.",
+      "translation": "O Allah, Knower of the unseen and the seen, Originator of the heavens and the earth, Lord and Sovereign of all things! I bear witness that there is no god worthy of worship but You. I seek refuge in You from the evil of my own soul and from the evil of Satan and his call to associate partners with You, and from bringing evil upon myself or upon another Muslim."
+    },
+    {
+      "id": 24,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الثَّبَاتَ فِي الْأَمْرِ وَالْعَزِيمَةَ عَلَى الرُّشْدِ وَأَسْأَلُكَ شُكْرَ نِعْمَتِكَ وَحُسْنَ عِبَادَتِكَ وَأَسْأَلُكَ قَلْبًا سَلِيمًا وَلِسَانًا صَادِقًا وَأَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا تَعْلَمُ وَأَسْتَغْفِرُكَ لِمَا تَعْلَمُ إِنَّكَ أَنْتَ عَلاَّمُ الْغُيُوبِ.",
+      "transliteration": "Allāhumma inni asʿaluka-s-sabāta fi-l-amri wa-l-ʿazimata ʿala-r-rushdi wa asʿaluka mujibāti rahmatika wa ʿazāima maghfiratika wa asʿaluka shukra niʿmatika wa husna ʿibādatika wa asʿaluka qalban saliman wa lisānan sādiqan wa asʿaluka min khayri mā taʿlamu wa aʿuzu bika min sharri mā taʿlamu wa astaghfiruka limā taʿlamu innaka anta ʿallāmu-l-ghuyub.",
+      "translation": "O Allah, I ask You for steadfastness in the matter and resolve to follow the right path; I ask You for all that brings Your mercy and all that secures Your forgiveness; I ask You for gratitude for Your blessings and excellence in worshipping You; I ask You for a sound heart and a truthful tongue; I ask You for the good of what You know, I seek refuge in You from the evil of what You know, and I seek Your forgiveness for what You know, for You are the Knower of the unseen."
+    },
+    {
+      "id": 25,
+      "arabic": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+      "transliteration": "Allāhumma-kfiniī bihalālika ʿan harāmika wa aghninī bi-fazlika ʿamman siwāk.",
+      "translation": "O Allah, suffice me with what You have made lawful against what You have made unlawful, and by Your bounty make me independent of all besides You."
+    },
+    {
+      "id": 26,
+      "arabic": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لاَ إِلَهَ إِلاَّ أَنْتَ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ وَإِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ لاَ إِلَهَ إِلاَّ أَنْتَ.",
+      "transliteration": "Allāhumma ʿāfinī fi badanī, Allāhumma ʿāfinī fi samʿī, Allāhumma ʿāfinī fi basarī lā ilāha illā Anta. Allāhumma innī aʿuzu bika mina-l-kufri walfaqri wa aʿuzu bika min azābi-l-qabri lā ilāha illā Anta (Se bār).",
+      "translation": "O Allah, grant me well-being in my body. O Allah, grant me well-being in my hearing. O Allah, grant me well-being in my sight. There is no god but You. O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. There is no god but You. (Three times.)"
+    },
+    {
+      "id": 27,
+      "arabic": "رَبِّ أَعِنِّي وَلاَ تُعِنْ عَلَيَّ وَانْصُرْنِي وَلاَ تَنْصُرْ عَلَيَّ وَامْكُرْ لِي وَلاَ تَمْكُرْ عَلَيَّ وَاهْدِنِي وَيَسِّرْ الْهُدَى إِلَيَّ وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ رَبِّ اجْعَلْنِي لَكَ شَكَّارًا لَكَ ذَكَّارًا لَكَ رَهَّابًا لَكَ مِطْوَاعًا إِلَيْكَ مُخْبِتًا لَكَ أَوَّاهًا مُنِيبًا رَبِّ تَقَبَّلْ تَوْبَتِي وَاغْسِلْ حَوْبَتِي وَأَجِبْ دَعْوَتِي وَثَبِّتْ حُجَّتِي وَسَدِّدْ لِسَانِي وَاهْدِ قَلْبِي وَاسْلُلْ سَخِيمَةَ صَدْرِي.",
+      "transliteration": "Rabbi aʿinni wa lā tuʿin ʿalayya, wansurni wa lā tansur ʿalayya, wamkur li wa lā tamkur ʿalayya, wahdini wa yassiril-hudā li, wansurni ʿalā man baghā ʿalayya. Rabbi-jʿalni laka shakkāran laka zakkāran laka rahhāban laka mutiʿan laka mukhbitan ilayka awwāhan muniban. Rabbi taqabbal tawbatī waghsil hawbati wa ajib daʿwati wa sabbit hujjati wa saddid lisāni wa-hdi qalbi wa-slul sakhimata sardri.",
+      "translation": "My Lord, help me and do not help others against me; grant me victory and do not grant others victory over me; plan in my favour and do not plan against me; guide me and make guidance easy for me; and help me against those who transgress against me. My Lord, make me grateful to You, ever remembering You, fearful of You, obedient to You, humble before You, ever turning to You in supplication and repentance. My Lord, accept my repentance, wash away my sin, answer my supplication, establish my proof, guide my heart, make my tongue truthful and remove the rancour from my heart."
+    },
+    {
+      "id": 28,
+      "arabic": "اللَّهُمَّ لَكَ الْحَمْدُ كُلُّهُ اللَّهُمَّ لاَ قَابِضَ لِمَا بَسَطْتَ وَلاَ بَاسِطَ لِمَا قَبَضْتَ وَلاَ هَادِيَ لِمَنْ أَضْلَلْتَ وَلاَ مُضِلَّ لِمَنْ هَدَيْتَ وَلاَ مُعْطِيَ لِمَا مَنَعْتَ وَلاَ مَانِعَ لِمَا أَعْطَيْتَ وَلاَ مُقَرِّبَ لِمَا بَاعَدْتَ وَلاَ مُبَاعِدَ لِمَا قَرَّبْتَ اللَّهُمَّ ابْسُطْ عَلَيْنَا مِنْ بَرَكَاتِكَ وَرَحْمَتِكَ وَفَضْلِكَ وَرِزْقِكَ اللَّهُمَّ إِنِّي أَسْأَلُكَ النَّعِيمَ الْمُقِيمَ الَّذِي لاَ يَحُولُ وَلاَ يَزُولُ اللَّهُمَّ إِنِّي أَسْأَلُكَ النَّعِيمَ يَوْمَ الْعَيْلَةِ وَالأَمْنَ يَوْمَ الْخَوْفِ اللَّهُمَّ إِنِّي عَائِذٌ بِكَ مِنْ شَرِّ مَا أَعْطَيْتَنَا وَشَرِّ مَا مَنَعْتَ مِنَّا اللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِنَا وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ اللَّهُمَّ تَوَفَّنَا مُسْلِمِينَ وَأَحْيِنَا مُسْلِمِينَ وَأَلْحِقْنَا بِالصَّالِحِينَ غَيْرَ خَزَايَا وَلاَ مَفْتُونِينَ اللَّهُمَّ قَاتِلِ الْكَفَرَةَ الَّذِينَ يُكَذِّبُونَ رُسُلَكَ وَيَصُدُّونَ عَنْ سَبِيلِكَ وَاجْعَلْ عَلَيْهِمْ رِجْزَكَ وَعَذَابَكَ اللَّهُمَّ قَاتِلْ كَفَرَةَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَهَ الْحَقِّ.",
+      "transliteration": "Allāhumma laka-l-hamdu kulluh. Allāhumma lā qābiza limā basatta, wa lā bāsita limā qabazta, wa lā hādiya liman azlalta, wa lā muzilla liman hadayta, wa lā muʿtiya limā manaʿta, wa lā māniʿa limā aʿtayta, wa lā muqarriba limā bāʿadta, wa lā mubāʿida limā qarrabta. Allāhumma-bsut ʿalaynā min barakātika wa rahmatika wa fazlika wa rizqik. Allāhumma innī asʿaluka-n-naʿima-l-muqima-l-lazi lā yahulu wa lā yazul. Allāhumma inni asʿaluka-n-naʿima yawma-l-ʿaylati wal-amna yawmal-khawf. Allāhumma innī ʿā-izun bika min sharri mā aʿtaytanā wa sharri mā manaʿtanā. Allāhumma habbib ilayna-l-imāna wa zayyinhu fi qulubinā wa karrih ilayna-l-kufra wa-l-fusuqa wa-l-ʿisyona wa-j-ʿalnā mina-r-rāshidin. Allāhumma tawaffanā muslimina wa ahyinā muslimina wa alhiqnā bi-s-sālihina ghayra khazāyo wa lā maftunin. Allāhumma qātili-l-kafarata-l-lazina yukazzibuna rusulaka wa yasudduna ʿan sabilika wa-j-ʿal ʿalayhim rijzaka wa ʿazābak. Allāhumma qātili-l-kafarata-l-lazina utul-kitāba ilāha-l-haqqi.",
+      "translation": "O Allah, to You belongs all praise. O Allah, none can withhold what You extend and none can extend what You withhold; none can guide whom You let go astray and none can misguide whom You guide; none can give what You prevent and none can prevent what You give; none can bring near what You put far and none can put far what You bring near. O Allah, pour upon us Your blessings, mercy, bounty and provision. O Allah, I ask You for lasting bliss that neither changes nor ends. O Allah, I ask You for blessing on the day of want and safety on the day of fear. O Allah, I seek refuge in You from the evil of what You have given us and from the evil of what You have withheld from us. O Allah, make faith beloved to us and adorn it in our hearts, make disbelief, wickedness and disobedience hateful to us, and make us among the rightly guided. O Allah, let us die as Muslims, let us live as Muslims, and join us with the righteous, neither disgraced nor led into trial. O Allah, fight the disbelievers who deny Your messengers and turn people from Your path, and send upon them Your wrath and Your punishment. O Allah, fight the disbelievers among those who were given the Scripture, O True God!"
+    },
+    {
+      "id": 29,
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ.",
+      "transliteration": "Allāhumma salli ʿalā Muhammadin wa ʿalā āli Muhammad kamā sallayta ʿalā Ibrāhima wa ʿalā āli Ibrāhima innaka hamidun(m) majid. Allāhumma bārik ʿalā Muhammadin wa ʿalā āli Muhammad kamā bārakta ʿalā Ibrāhima wa ʿalā āli Ibrāhima innaka hamidun(m) majid.",
+      "translation": "O Allah, send blessings upon Muhammad and the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious."
+    },
+    {
+      "id": 30,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْفِرْدَوْسَ الأَعْلَى مِنَ الْجَنَّةِ.",
+      "transliteration": "Allāhumma inni asʿaluka-l-firdasa-l-aʿla mina-l-jannati(h).",
+      "translation": "O Allah, I ask You for the highest Firdaws of Paradise."
+    },
+    {
+      "id": 31,
+      "arabic": "اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ",
+      "transliteration": "Allāhumma ajirnī mina-n-nār. Allāhumma ajirnī mina-n-nār. Allāhumma ajirnī mina-n-nār.",
+      "translation": "O Allah, save me from the Fire. O Allah, save me from the Fire. O Allah, save me from the Fire."
+    },
+    {
+      "id": 32,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ.",
+      "transliteration": "Allāhumma inni asʿaluka-l-jannah. Allāhumma inni asʿaluka-l-jannah. Allāhumma inni asʿaluka-l-jannah.",
+      "translation": "O Allah, I ask You for Paradise. O Allah, I ask You for Paradise. O Allah, I ask You for Paradise."
+    },
+    {
+      "id": 33,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْمُعَافَاةَ فِي الدُّنْيَا وَالْآخِرَةِ.",
+      "transliteration": "Allāhumma inni asʿaluka-l-muʿāfāta fi-d-dunyā wa-l-ākhira.",
+      "translation": "O Allah, I ask You for well-being in this world and the Hereafter."
+    },
+    {
+      "id": 34,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْيَقِينَ وَالْمُعَافَاةَ.",
+      "transliteration": "Allāhumma inni asʿaluka-l-yaqina wa-l-muʿāfāta(h).",
+      "translation": "O Allah, I ask You for certainty and well-being."
+    },
+    {
+      "id": 35,
+      "arabic": "اللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا يَحُولُ بَيْنَنَا وَبَيْنَ مَعَاصِيكَ وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا اللَّهُمَّ مَتِّعْنَا بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا مَا أَحْيَيْتَنَا وَاجْعَلْهُ الْوَارِثَ مِنَّا وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا وَانْصُرْنَا عَلَى مَنْ عَادَانَا وَلاَ تَجْعَلْ مُصِيبَتَنَا فِي دِينِنَا وَلاَ تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا وَلاَ مَبْلَغَ عِلْمِنَا وَلاَ تُسَلِّطْ عَلَيْنَا مَنْ لاَ يَرْحَمُنَا.",
+      "transliteration": "Allāhumma-qsim lanā min khashyatika mā yahulu baynanā wa bayna maʿāsika, wa min tāʿatika mā tuballighunā bihi jannataka, wa mina-l-yaqini mā tuhawwinu bihi ʿalaynā masāiba-d-dunyo. Allāhumma mattiʿnā biasmāʿinā wa absārinā wa quwwatinā mā ahyaytanā, wajʿalhu-l-wārisa minnā, wajʿal saʿrana ʿalā man zalamanā, wansurnā ʿalā man ʿādānā, wa lā tajʿal musibatanā fi dininā, wa lā tajʿali-d-dunyo akbara hamminā wa lā mablagha ʿilminā, wa lā tusallit ʿalaynā man lā yarhamnā.",
+      "translation": "O Allah, grant us such fear of You as will stand between us and disobeying You, such obedience to You as will bring us to Your Paradise, and such certainty as will make the hardships of this world easy for us. Let us enjoy our hearing, our sight and our strength for as long as You keep us alive, and make them remain with us to the end. Take our revenge on those who wrong us and help us against those who are hostile to us. Let not our misfortune be in our religion, do not make this world our greatest concern or the limit of our knowledge, and do not give power over us to those who show us no mercy."
+    },
+    {
+      "id": 36,
+      "arabic": "اللَّهُمَّ حَاسِبْنِي حِسَابًا يَسِيرًا",
+      "transliteration": "Allāhumma hāsibni hisāban yasirā.",
+      "translation": "O Allah, make my reckoning an easy one."
+    },
+    {
+      "id": 37,
+      "arabic": "اللَّهُمَّ أَحْيِنِي مِسْكِينًا وَأَمِتْنِي مِسْكِينًا وَاحْشُرْنِي فِي زُمْرَةِ الْمَسَاكِينِ.",
+      "transliteration": "Allāhumma ahyini miskinan wa amitni miskinan wahshurni fi zumratil-masākin.",
+      "translation": "O Allah, let me live humble and poor, let me die humble and poor, and gather me on the Day of Resurrection among the poor."
+    },
+    {
+      "id": 38,
+      "arabic": "اللَّهُمَّ كَمَا حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي.",
+      "transliteration": "Allāhumma kamā hassanta khalqi fahassin khuluqi.",
+      "translation": "O Allah, just as You have made my form beautiful, make my character beautiful too."
+    },
+    {
+      "id": 39,
+      "arabic": "اللَّهُمَّ جَدِّدِ الْإِيمَانَ فِي قَلْبِي.",
+      "transliteration": "Allāhumma jaddidi-l-imāna fi qulubinā.",
+      "translation": "O Allah, renew the faith in my heart."
+    },
+    {
+      "id": 40,
+      "arabic": "اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَاجْعَلْهُمَا الْوَارِثَيْنِ مِنِّي وَانْصُرْنِي عَلَى مَنْ ظَلَمَنِي وَأَرِنِي فِيهِ ثَأْرِي.",
+      "transliteration": "Allāhumma amtiʿni bisamʿi wa basari hattā tajʿalahumal-wārisa minni, wa ʿāfini fi dini wa fi jasadi, wansurni mimman zalamani hattā turiyani fihi saʿri. Allāhumma inni aslamtu nafsi ilayka wa fawwaztu amri ilayka wa aljaʿtu zahri ilayka wa khallaytu wajhi ilayka lā malja-a wa lā manjā minka illā ilayka āmantu birasulikal-lazi arsalta wa bikitābikal-lazi anzalta.",
+      "translation": "O Allah, let me enjoy my hearing and my sight and make them remain with me to the end; grant me well-being in my religion and my body; help me against the one who wronged me and let me see my right restored from him. O Allah, I have submitted my soul to You, entrusted my affair to You, turned my face to You and relied upon You for support. There is no refuge and no escape from You except to You. I believe in Your Prophet whom You sent and in Your Book which You revealed."
+    },
+    {
+      "id": 41,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَرَحْمَتِكَ فَإِنَّهُ لاَ يَمْلِكُهَا إِلاَّ أَنْتَ.",
+      "transliteration": "Allāhumma inni asʿaluka min fazlika wa rahmatika fa-innahu lā yamlikuhā illā ant.",
+      "translation": "O Allah, I ask You of Your bounty and Your mercy, for none possesses them but You."
+    },
+    {
+      "id": 42,
+      "arabic": "اللَّهُمَّ آتِنَا أَفْضَلَ مَا تُؤْتِي عِبَادَكَ الصَّالِحِينَ.",
+      "transliteration": "Allāhumma ātini afzala mā tuʿti ʿibādakas-sālihin.",
+      "translation": "O Allah, grant us the best of what You grant Your righteous servants."
+    },
+    {
+      "id": 43,
+      "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ.",
+      "transliteration": "Allāhumma yo muqalliba-l-qulub, sabbit qalbī ʿalā dinik.",
+      "translation": "O Turner of hearts, make my heart firm upon Your religion."
+    },
+    {
+      "id": 44,
+      "arabic": "اللَّهُمَّ هَبِ الْمُسِيئِينَ مِنَّا لِلْمُحْسِنِينَ.",
+      "transliteration": "Allāhumma habil-musi-ina minnā lil-muhsinina wa aʿti muhsinanā mā sa-al.",
+      "translation": "O Allah, forgive the wrongdoers among us for the sake of those who do good, and grant those among us who do good what they have asked for."
+    },
+    {
+      "id": 45,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ إِيمَانًا لاَ يَرْتَدُّ وَنَعِيمًا لاَ يَنْفَدُ وَمُرَافَقَةَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي أَعْلَى جَنَّةِ الْخُلْدِ.",
+      "transliteration": "Allāhumma inni asʿaluka imānan lā yartaddu wa naʿiman lā yanfadu wa murāfaqata Muhammadin (s) fi aʿla jannati-l-khuld.",
+      "translation": "O Allah, I ask You for faith that never turns back, bliss that never runs out, and the company of Muhammad ﷺ in the highest level of the Garden of Eternity."
+    },
+    {
+      "id": 46,
+      "arabic": "اللَّهُمَّ اجْعَلْنِي مِفْتَاحًا لِلْخَيْرِ مُغْلاَقًا لِلشَّرِّ وَلاَ تَجْعَلْنِي مِفْتَاحًا لِلشَّرِّ مُغْلاَقًا لِلْخَيْرِ.",
+      "transliteration": "Allāhumma-jʿalnī miftāhan li-l-khayri mughlāqan li-sh-sharri, wa lā tajʿalnī miftāhan li-sh-sharri mughlāqan li-l-khayr.",
+      "translation": "O Allah, make me a key to good and a lock against evil, and do not make me a key to evil and a lock against good."
+    },
+    {
+      "id": 47,
+      "arabic": "اللَّهُمَّ اسْتُرْ عَوْرَتِي وَآمِنْ رَوْعَتِي وَاقْضِ دَيْنِي وَاحْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.",
+      "transliteration": "Allāhumma-stur ʿawrati wa āmin rawʿati waqzi ʿannī daynī. Wahfaznī min bayni yadayya wa min khalfī wa ʿan yaminī wa ʿan shimālī wa min fawqī wa aʿuzu bika an ughtāla min tahtī.",
+      "translation": "O Allah, cover my faults, turn my fears into safety, settle my debt, and protect me from before me and behind me, from my right and my left and from above me; and I seek refuge in Your greatness from being destroyed unexpectedly from beneath me."
+    },
+    {
+      "id": 48,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ وَتَرْكَ الْمُنْكَرَاتِ وَحُبَّ الْمَسَاكِينِ وَأَنْ تَغْفِرَ لِي وَتَرْحَمَنِي وَإِذَا أَرَدْتَ فِتْنَةً فِي قَوْمٍ فَتَوَفَّنِي غَيْرَ مَفْتُونٍ وَأَسْأَلُكَ حُبَّكَ وَحُبَّ مَنْ يُحِبُّكَ وَحُبَّ عَمَلٍ يُقَرِّبُنِي إِلَى حُبِّكَ.",
+      "transliteration": "Allāhumma inni asʿaluka fiʿla-l-khayrāti wa tarka-l-munkarāti wa hubba-l-masākīni wa an taghfira lī wa tarhamanī wa tatūba ʿalayya, wa izā aradta bi-ʿibādika fitnatan fa-qbiznī ilayka ghayra maftūn. Allāhumma innī asʿaluka hubbaka wa hubba man yuhibbuka wa hubba ʿamalin yuqarribu ilā hubbik.",
+      "translation": "O Allah, I ask You for the doing of good deeds, the leaving of evil ones and love for the poor. And when You wish to put Your servants to trial, take me to You without being put to that trial."
+    },
+    {
+      "id": 49,
+      "arabic": "اللَّهُمَّ قِنِي شَرَّ نَفْسِي وَاعْزِمْ لِي عَلَى أَرْشَدِ أَمْرِي.",
+      "transliteration": "Allāhumma qinī sharra nafsī wa-ʿzim li ʿalā arshadi amrī.",
+      "translation": "O Allah, protect me from the evil of my own soul and strengthen my resolve in the most rightly guided of my affairs."
+    },
+    {
+      "id": 50,
+      "arabic": "اللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ.",
+      "transliteration": "Allāhumma ahsin ʿāqibatanā fil-umuri kullihā wa ajirnā min khizyi-d-dunyā wal-ākhirati(h).",
+      "translation": "O Allah, make good the outcome of all our affairs, and protect us from disgrace in this world and from the punishment of the Hereafter."
+    },
+    {
+      "id": 51,
+      "arabic": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا.",
+      "transliteration": "Allāhumma-nfaʿni bimā ʿallamtani wa ʿallimni mā yanfaʿuni warzuqni ʿilman tanfaʿuni bih.",
+      "translation": "O Allah, benefit me with what You have taught me, teach me what will benefit me, and increase me in knowledge."
+    },
+    {
+      "id": 52,
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِيشَةً نَقِيَّةً وَمَيْتَةً سَوِيَّةً وَمَرَدًّا غَيْرَ مُخْزٍ وَلاَ فَاضِحٍ.",
+      "transliteration": "Allāhumma inni asʿaluka ʿishatan naqiyyatan wa maytatan sawiyyatan wa maraddan ghayra mukhzin wa lā fāzih.",
+      "translation": "O Allah, I ask You for a pure life, an upright death and a return free of humiliation and disgrace."
+    },
+    {
+      "id": 53,
+      "arabic": "اللَّهُمَّ حَبِّبْ إِلَيْنَا لِقَاءَكَ وَسَهِّلْ عَلَيْنَا قَضَاءَكَ وَاقْلِلْ مِنَ الدُّنْيَا زَادَنَا.",
+      "transliteration": "Allāhumma habbib ilaynā liqā-aka wa sahhil ʿalaynā qazā-aka wa aqlil lanā minad-dunyā.",
+      "translation": "O Allah, make meeting You beloved to us, make Your decree easy for us and make this world small in our eyes."
+    },
+    {
+      "id": 54,
+      "arabic": "اللَّهُمَّ اسْتَعْمِلْنِي بِطَاعَتِكَ.",
+      "transliteration": "Allāhumma-staʿmilnī fi tāʿatik.",
+      "translation": "O Allah, employ me in Your obedience."
+    },
+    {
+      "id": 55,
+      "arabic": "يَا وَلِيَّ الْإِسْلاَمِ وَأَهْلِهِ ثَبِّتْنِي بِهِ حَتَّى أَلْقَاكَ.",
+      "transliteration": "Yā waliyya-l-islami wa ahlihi, massikni bil-islami hattā alqāka ʿalayh.",
+      "translation": "O Guardian of Islam and its people, keep me firm upon it until I meet You."
+    }
+  ]
+}
